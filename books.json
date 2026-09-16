@@ -1,0 +1,4226 @@
+[
+  {
+    "book_id": "BK10001",
+    "title": "Database System Concepts",
+    "author": "Silberschatz, Korth & Sudarshan",
+    "genre": "Database Systems",
+    "total_copies": 74,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10002",
+    "title": "Fundamentals of Database Systems",
+    "author": "Ramez Elmasri & Shamkant Navathe",
+    "genre": "Database Systems",
+    "total_copies": 94,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10003",
+    "title": "SQL Queries for Mere Mortals",
+    "author": "C.J. Date",
+    "genre": "Database Systems",
+    "total_copies": 93,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10004",
+    "title": "Database Management Systems",
+    "author": "Raghu Ramakrishnan & Johannes Gehrke",
+    "genre": "Database Systems",
+    "total_copies": 93,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10005",
+    "title": "An Introduction to Database Systems",
+    "author": "Hector Garcia-Molina",
+    "genre": "Database Systems",
+    "total_copies": 71,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10006",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Thomas Connolly & Carolyn Begg",
+    "genre": "Database Systems",
+    "total_copies": 82,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10007",
+    "title": "NoSQL Distilled",
+    "author": "Martin Fowler",
+    "genre": "Database Systems",
+    "total_copies": 51,
+    "available_copies": 44
+  },
+  {
+    "book_id": "BK10008",
+    "title": "High Performance MySQL",
+    "author": "Rick van der Lans",
+    "genre": "Database Systems",
+    "total_copies": 50,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10009",
+    "title": "Database Internals",
+    "author": "Joe Celko",
+    "genre": "Database Systems",
+    "total_copies": 63,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10010",
+    "title": "Refactoring Databases",
+    "author": "Pramod J. Sadalage",
+    "genre": "Database Systems",
+    "total_copies": 94,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10011",
+    "title": "Modern Database Management",
+    "author": "Silberschatz, Korth & Sudarshan",
+    "genre": "Database Systems",
+    "total_copies": 100,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10012",
+    "title": "PostgreSQL: Up and Running",
+    "author": "Ramez Elmasri & Shamkant Navathe",
+    "genre": "Database Systems",
+    "total_copies": 88,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10013",
+    "title": "MongoDB: The Definitive Guide",
+    "author": "C.J. Date",
+    "genre": "Database Systems",
+    "total_copies": 73,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10014",
+    "title": "Learning SQL",
+    "author": "Raghu Ramakrishnan & Johannes Gehrke",
+    "genre": "Database Systems",
+    "total_copies": 71,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10015",
+    "title": "Database Reliability Engineering",
+    "author": "Hector Garcia-Molina",
+    "genre": "Database Systems",
+    "total_copies": 65,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10016",
+    "title": "Advanced SQL Database Architecture",
+    "author": "Thomas Connolly & Carolyn Begg",
+    "genre": "Database Systems",
+    "total_copies": 91,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10017",
+    "title": "Distributed Database Systems",
+    "author": "Martin Fowler",
+    "genre": "Database Systems",
+    "total_copies": 75,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10018",
+    "title": "Graph Databases in Action",
+    "author": "Rick van der Lans",
+    "genre": "Database Systems",
+    "total_copies": 96,
+    "available_copies": 95
+  },
+  {
+    "book_id": "BK10019",
+    "title": "Redis in Action",
+    "author": "Joe Celko",
+    "genre": "Database Systems",
+    "total_copies": 52,
+    "available_copies": 41
+  },
+  {
+    "book_id": "BK10020",
+    "title": "Cassandra: The Definitive Guide",
+    "author": "Pramod J. Sadalage",
+    "genre": "Database Systems",
+    "total_copies": 57,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10021",
+    "title": "Database System Concepts (Ed. 4)",
+    "author": "Silberschatz, Korth & Sudarshan",
+    "genre": "Database Systems",
+    "total_copies": 56,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10022",
+    "title": "Fundamentals of Database Systems (Ed. 4)",
+    "author": "Ramez Elmasri & Shamkant Navathe",
+    "genre": "Database Systems",
+    "total_copies": 50,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10023",
+    "title": "SQL Queries for Mere Mortals (Ed. 4)",
+    "author": "C.J. Date",
+    "genre": "Database Systems",
+    "total_copies": 98,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10024",
+    "title": "Database Management Systems (Ed. 4)",
+    "author": "Raghu Ramakrishnan & Johannes Gehrke",
+    "genre": "Database Systems",
+    "total_copies": 62,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10025",
+    "title": "An Introduction to Database Systems (Ed. 4)",
+    "author": "Hector Garcia-Molina",
+    "genre": "Database Systems",
+    "total_copies": 99,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10026",
+    "title": "Designing Data-Intensive Applications (Ed. 4)",
+    "author": "Thomas Connolly & Carolyn Begg",
+    "genre": "Database Systems",
+    "total_copies": 78,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10027",
+    "title": "NoSQL Distilled (Ed. 4)",
+    "author": "Martin Fowler",
+    "genre": "Database Systems",
+    "total_copies": 58,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10028",
+    "title": "High Performance MySQL (Ed. 4)",
+    "author": "Rick van der Lans",
+    "genre": "Database Systems",
+    "total_copies": 65,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10029",
+    "title": "Database Internals (Ed. 4)",
+    "author": "Joe Celko",
+    "genre": "Database Systems",
+    "total_copies": 81,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10030",
+    "title": "Refactoring Databases (Ed. 4)",
+    "author": "Pramod J. Sadalage",
+    "genre": "Database Systems",
+    "total_copies": 90,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10031",
+    "title": "Modern Database Management (Ed. 4)",
+    "author": "Silberschatz, Korth & Sudarshan",
+    "genre": "Database Systems",
+    "total_copies": 88,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10032",
+    "title": "PostgreSQL: Up and Running (Ed. 4)",
+    "author": "Ramez Elmasri & Shamkant Navathe",
+    "genre": "Database Systems",
+    "total_copies": 74,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10033",
+    "title": "MongoDB: The Definitive Guide (Ed. 4)",
+    "author": "C.J. Date",
+    "genre": "Database Systems",
+    "total_copies": 86,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10034",
+    "title": "Learning SQL (Ed. 4)",
+    "author": "Raghu Ramakrishnan & Johannes Gehrke",
+    "genre": "Database Systems",
+    "total_copies": 68,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10035",
+    "title": "Database Reliability Engineering (Ed. 4)",
+    "author": "Hector Garcia-Molina",
+    "genre": "Database Systems",
+    "total_copies": 81,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10036",
+    "title": "Advanced SQL Database Architecture (Ed. 4)",
+    "author": "Thomas Connolly & Carolyn Begg",
+    "genre": "Database Systems",
+    "total_copies": 64,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10037",
+    "title": "Distributed Database Systems (Ed. 4)",
+    "author": "Martin Fowler",
+    "genre": "Database Systems",
+    "total_copies": 88,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10038",
+    "title": "Graph Databases in Action (Ed. 4)",
+    "author": "Rick van der Lans",
+    "genre": "Database Systems",
+    "total_copies": 83,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10039",
+    "title": "Redis in Action (Ed. 4)",
+    "author": "Joe Celko",
+    "genre": "Database Systems",
+    "total_copies": 60,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10040",
+    "title": "Cassandra: The Definitive Guide (Ed. 4)",
+    "author": "Pramod J. Sadalage",
+    "genre": "Database Systems",
+    "total_copies": 50,
+    "available_copies": 45
+  },
+  {
+    "book_id": "BK10041",
+    "title": "Database System Concepts (Ed. 5)",
+    "author": "Silberschatz, Korth & Sudarshan",
+    "genre": "Database Systems",
+    "total_copies": 52,
+    "available_copies": 41
+  },
+  {
+    "book_id": "BK10042",
+    "title": "Fundamentals of Database Systems (Ed. 5)",
+    "author": "Ramez Elmasri & Shamkant Navathe",
+    "genre": "Database Systems",
+    "total_copies": 67,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10043",
+    "title": "SQL Queries for Mere Mortals (Ed. 5)",
+    "author": "C.J. Date",
+    "genre": "Database Systems",
+    "total_copies": 100,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10044",
+    "title": "Database Management Systems (Ed. 5)",
+    "author": "Raghu Ramakrishnan & Johannes Gehrke",
+    "genre": "Database Systems",
+    "total_copies": 70,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10045",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen (CLRS)",
+    "genre": "Computer Science",
+    "total_copies": 57,
+    "available_copies": 57
+  },
+  {
+    "book_id": "BK10046",
+    "title": "The Art of Computer Programming",
+    "author": "Donald Knuth",
+    "genre": "Computer Science",
+    "total_copies": 56,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10047",
+    "title": "Algorithms in C++",
+    "author": "Robert Sedgewick",
+    "genre": "Computer Science",
+    "total_copies": 81,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10048",
+    "title": "Compilers: Principles, Techniques, & Tools",
+    "author": "Alfred V. Aho",
+    "genre": "Computer Science",
+    "total_copies": 62,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10049",
+    "title": "Data Structures and Algorithms in Java",
+    "author": "Michael T. Goodrich",
+    "genre": "Computer Science",
+    "total_copies": 93,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10050",
+    "title": "The Algorithm Design Manual",
+    "author": "Steven S. Skiena",
+    "genre": "Computer Science",
+    "total_copies": 72,
+    "available_copies": 72
+  },
+  {
+    "book_id": "BK10051",
+    "title": "Algorithm Design",
+    "author": "Jon Kleinberg & Eva Tardos",
+    "genre": "Computer Science",
+    "total_copies": 81,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10052",
+    "title": "Graph Theory with Applications",
+    "author": "Narsingh Deo",
+    "genre": "Computer Science",
+    "total_copies": 72,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10053",
+    "title": "Data Structures Using C",
+    "author": "Sartaj Sahni",
+    "genre": "Computer Science",
+    "total_copies": 93,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10054",
+    "title": "Fundamentals of Computer Algorithms",
+    "author": "Ellis Horowitz",
+    "genre": "Computer Science",
+    "total_copies": 52,
+    "available_copies": 44
+  },
+  {
+    "book_id": "BK10055",
+    "title": "Dynamic Programming & Optimization",
+    "author": "Thomas H. Cormen (CLRS)",
+    "genre": "Computer Science",
+    "total_copies": 82,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10056",
+    "title": "Automata Theory and Computation",
+    "author": "Donald Knuth",
+    "genre": "Computer Science",
+    "total_copies": 56,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10057",
+    "title": "Discrete Mathematics and Its Applications",
+    "author": "Robert Sedgewick",
+    "genre": "Computer Science",
+    "total_copies": 85,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10058",
+    "title": "Problem Solving with C++",
+    "author": "Alfred V. Aho",
+    "genre": "Computer Science",
+    "total_copies": 55,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10059",
+    "title": "Computer Science: An Interdisciplinary Approach",
+    "author": "Michael T. Goodrich",
+    "genre": "Computer Science",
+    "total_copies": 86,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10060",
+    "title": "Competitive Programming",
+    "author": "Steven S. Skiena",
+    "genre": "Computer Science",
+    "total_copies": 64,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10061",
+    "title": "Elements of Programming Interviews",
+    "author": "Jon Kleinberg & Eva Tardos",
+    "genre": "Computer Science",
+    "total_copies": 62,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10062",
+    "title": "Concrete Mathematics",
+    "author": "Narsingh Deo",
+    "genre": "Computer Science",
+    "total_copies": 99,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10063",
+    "title": "Quantum Computing for Computer Scientists",
+    "author": "Sartaj Sahni",
+    "genre": "Computer Science",
+    "total_copies": 84,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10064",
+    "title": "Advanced Data Structures",
+    "author": "Ellis Horowitz",
+    "genre": "Computer Science",
+    "total_copies": 57,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10065",
+    "title": "Introduction to Algorithms (Ed. 4)",
+    "author": "Thomas H. Cormen (CLRS)",
+    "genre": "Computer Science",
+    "total_copies": 100,
+    "available_copies": 100
+  },
+  {
+    "book_id": "BK10066",
+    "title": "The Art of Computer Programming (Ed. 4)",
+    "author": "Donald Knuth",
+    "genre": "Computer Science",
+    "total_copies": 97,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10067",
+    "title": "Algorithms in C++ (Ed. 4)",
+    "author": "Robert Sedgewick",
+    "genre": "Computer Science",
+    "total_copies": 56,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10068",
+    "title": "Compilers: Principles, Techniques, & Tools (Ed. 4)",
+    "author": "Alfred V. Aho",
+    "genre": "Computer Science",
+    "total_copies": 96,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10069",
+    "title": "Data Structures and Algorithms in Java (Ed. 4)",
+    "author": "Michael T. Goodrich",
+    "genre": "Computer Science",
+    "total_copies": 82,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10070",
+    "title": "The Algorithm Design Manual (Ed. 4)",
+    "author": "Steven S. Skiena",
+    "genre": "Computer Science",
+    "total_copies": 60,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10071",
+    "title": "Algorithm Design (Ed. 4)",
+    "author": "Jon Kleinberg & Eva Tardos",
+    "genre": "Computer Science",
+    "total_copies": 80,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10072",
+    "title": "Graph Theory with Applications (Ed. 4)",
+    "author": "Narsingh Deo",
+    "genre": "Computer Science",
+    "total_copies": 97,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10073",
+    "title": "Data Structures Using C (Ed. 4)",
+    "author": "Sartaj Sahni",
+    "genre": "Computer Science",
+    "total_copies": 76,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10074",
+    "title": "Fundamentals of Computer Algorithms (Ed. 4)",
+    "author": "Ellis Horowitz",
+    "genre": "Computer Science",
+    "total_copies": 81,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10075",
+    "title": "Dynamic Programming & Optimization (Ed. 4)",
+    "author": "Thomas H. Cormen (CLRS)",
+    "genre": "Computer Science",
+    "total_copies": 58,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10076",
+    "title": "Automata Theory and Computation (Ed. 4)",
+    "author": "Donald Knuth",
+    "genre": "Computer Science",
+    "total_copies": 82,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10077",
+    "title": "Discrete Mathematics and Its Applications (Ed. 4)",
+    "author": "Robert Sedgewick",
+    "genre": "Computer Science",
+    "total_copies": 86,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10078",
+    "title": "Problem Solving with C++ (Ed. 4)",
+    "author": "Alfred V. Aho",
+    "genre": "Computer Science",
+    "total_copies": 80,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10079",
+    "title": "Computer Science: An Interdisciplinary Approach (Ed. 4)",
+    "author": "Michael T. Goodrich",
+    "genre": "Computer Science",
+    "total_copies": 52,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10080",
+    "title": "Competitive Programming (Ed. 4)",
+    "author": "Steven S. Skiena",
+    "genre": "Computer Science",
+    "total_copies": 65,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10081",
+    "title": "Elements of Programming Interviews (Ed. 4)",
+    "author": "Jon Kleinberg & Eva Tardos",
+    "genre": "Computer Science",
+    "total_copies": 93,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10082",
+    "title": "Concrete Mathematics (Ed. 4)",
+    "author": "Narsingh Deo",
+    "genre": "Computer Science",
+    "total_copies": 50,
+    "available_copies": 39
+  },
+  {
+    "book_id": "BK10083",
+    "title": "Quantum Computing for Computer Scientists (Ed. 4)",
+    "author": "Sartaj Sahni",
+    "genre": "Computer Science",
+    "total_copies": 98,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10084",
+    "title": "Advanced Data Structures (Ed. 4)",
+    "author": "Ellis Horowitz",
+    "genre": "Computer Science",
+    "total_copies": 85,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10085",
+    "title": "Introduction to Algorithms (Ed. 5)",
+    "author": "Thomas H. Cormen (CLRS)",
+    "genre": "Computer Science",
+    "total_copies": 77,
+    "available_copies": 72
+  },
+  {
+    "book_id": "BK10086",
+    "title": "The Art of Computer Programming (Ed. 5)",
+    "author": "Donald Knuth",
+    "genre": "Computer Science",
+    "total_copies": 92,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10087",
+    "title": "Algorithms in C++ (Ed. 5)",
+    "author": "Robert Sedgewick",
+    "genre": "Computer Science",
+    "total_copies": 63,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10088",
+    "title": "Compilers: Principles, Techniques, & Tools (Ed. 5)",
+    "author": "Alfred V. Aho",
+    "genre": "Computer Science",
+    "total_copies": 62,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10089",
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell & Peter Norvig",
+    "genre": "Artificial Intelligence",
+    "total_copies": 98,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10090",
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow, Yoshua Bengio",
+    "genre": "Artificial Intelligence",
+    "total_copies": 98,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10091",
+    "title": "Pattern Recognition and Machine Learning",
+    "author": "Christopher M. Bishop",
+    "genre": "Artificial Intelligence",
+    "total_copies": 85,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10092",
+    "title": "Machine Learning",
+    "author": "Tom M. Mitchell",
+    "genre": "Artificial Intelligence",
+    "total_copies": 67,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10093",
+    "title": "Reinforcement Learning: An Introduction",
+    "author": "Richard S. Sutton & Andrew G. Barto",
+    "genre": "Artificial Intelligence",
+    "total_copies": 53,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10094",
+    "title": "Learning From Data",
+    "author": "Yaser S. Abu-Mostafa",
+    "genre": "Artificial Intelligence",
+    "total_copies": 89,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10095",
+    "title": "Hands-On Machine Learning with Scikit-Learn, Keras, & TensorFlow",
+    "author": "Aurélien Géron",
+    "genre": "Artificial Intelligence",
+    "total_copies": 54,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10096",
+    "title": "Introduction to Machine Learning",
+    "author": "Ethem Alpaydin",
+    "genre": "Artificial Intelligence",
+    "total_copies": 87,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10097",
+    "title": "Python Machine Learning",
+    "author": "Sebastian Raschka",
+    "genre": "Artificial Intelligence",
+    "total_copies": 95,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10098",
+    "title": "Machine Learning Yearning",
+    "author": "Andrew Ng",
+    "genre": "Artificial Intelligence",
+    "total_copies": 83,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10099",
+    "title": "Natural Language Processing with Python",
+    "author": "Stuart Russell & Peter Norvig",
+    "genre": "Artificial Intelligence",
+    "total_copies": 66,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10100",
+    "title": "Computer Vision: Algorithms and Applications",
+    "author": "Ian Goodfellow, Yoshua Bengio",
+    "genre": "Artificial Intelligence",
+    "total_copies": 58,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10101",
+    "title": "Generative Deep Learning",
+    "author": "Christopher M. Bishop",
+    "genre": "Artificial Intelligence",
+    "total_copies": 69,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10102",
+    "title": "Neural Networks and Deep Learning",
+    "author": "Tom M. Mitchell",
+    "genre": "Artificial Intelligence",
+    "total_copies": 88,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10103",
+    "title": "Probabilistic Graphical Models",
+    "author": "Richard S. Sutton & Andrew G. Barto",
+    "genre": "Artificial Intelligence",
+    "total_copies": 57,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10104",
+    "title": "Applied Predictive Modeling",
+    "author": "Yaser S. Abu-Mostafa",
+    "genre": "Artificial Intelligence",
+    "total_copies": 74,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10105",
+    "title": "Building Machine Learning Powered Applications",
+    "author": "Aurélien Géron",
+    "genre": "Artificial Intelligence",
+    "total_copies": 92,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10106",
+    "title": "AI Superpowers",
+    "author": "Ethem Alpaydin",
+    "genre": "Artificial Intelligence",
+    "total_copies": 97,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10107",
+    "title": "Explainable AI in Practice",
+    "author": "Sebastian Raschka",
+    "genre": "Artificial Intelligence",
+    "total_copies": 74,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10108",
+    "title": "Deep Learning for Vision",
+    "author": "Andrew Ng",
+    "genre": "Artificial Intelligence",
+    "total_copies": 78,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10109",
+    "title": "Artificial Intelligence: A Modern Approach (Ed. 4)",
+    "author": "Stuart Russell & Peter Norvig",
+    "genre": "Artificial Intelligence",
+    "total_copies": 93,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10110",
+    "title": "Deep Learning (Ed. 4)",
+    "author": "Ian Goodfellow, Yoshua Bengio",
+    "genre": "Artificial Intelligence",
+    "total_copies": 87,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10111",
+    "title": "Pattern Recognition and Machine Learning (Ed. 4)",
+    "author": "Christopher M. Bishop",
+    "genre": "Artificial Intelligence",
+    "total_copies": 86,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10112",
+    "title": "Machine Learning (Ed. 4)",
+    "author": "Tom M. Mitchell",
+    "genre": "Artificial Intelligence",
+    "total_copies": 68,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10113",
+    "title": "Reinforcement Learning: An Introduction (Ed. 4)",
+    "author": "Richard S. Sutton & Andrew G. Barto",
+    "genre": "Artificial Intelligence",
+    "total_copies": 52,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10114",
+    "title": "Learning From Data (Ed. 4)",
+    "author": "Yaser S. Abu-Mostafa",
+    "genre": "Artificial Intelligence",
+    "total_copies": 58,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10115",
+    "title": "Hands-On Machine Learning with Scikit-Learn, Keras, & TensorFlow (Ed. 4)",
+    "author": "Aurélien Géron",
+    "genre": "Artificial Intelligence",
+    "total_copies": 64,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10116",
+    "title": "Introduction to Machine Learning (Ed. 4)",
+    "author": "Ethem Alpaydin",
+    "genre": "Artificial Intelligence",
+    "total_copies": 97,
+    "available_copies": 88
+  },
+  {
+    "book_id": "BK10117",
+    "title": "Python Machine Learning (Ed. 4)",
+    "author": "Sebastian Raschka",
+    "genre": "Artificial Intelligence",
+    "total_copies": 67,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10118",
+    "title": "Machine Learning Yearning (Ed. 4)",
+    "author": "Andrew Ng",
+    "genre": "Artificial Intelligence",
+    "total_copies": 73,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10119",
+    "title": "Natural Language Processing with Python (Ed. 4)",
+    "author": "Stuart Russell & Peter Norvig",
+    "genre": "Artificial Intelligence",
+    "total_copies": 69,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10120",
+    "title": "Computer Vision: Algorithms and Applications (Ed. 4)",
+    "author": "Ian Goodfellow, Yoshua Bengio",
+    "genre": "Artificial Intelligence",
+    "total_copies": 57,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10121",
+    "title": "Generative Deep Learning (Ed. 4)",
+    "author": "Christopher M. Bishop",
+    "genre": "Artificial Intelligence",
+    "total_copies": 99,
+    "available_copies": 91
+  },
+  {
+    "book_id": "BK10122",
+    "title": "Neural Networks and Deep Learning (Ed. 4)",
+    "author": "Tom M. Mitchell",
+    "genre": "Artificial Intelligence",
+    "total_copies": 58,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10123",
+    "title": "Probabilistic Graphical Models (Ed. 4)",
+    "author": "Richard S. Sutton & Andrew G. Barto",
+    "genre": "Artificial Intelligence",
+    "total_copies": 72,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10124",
+    "title": "Applied Predictive Modeling (Ed. 4)",
+    "author": "Yaser S. Abu-Mostafa",
+    "genre": "Artificial Intelligence",
+    "total_copies": 58,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10125",
+    "title": "Building Machine Learning Powered Applications (Ed. 4)",
+    "author": "Aurélien Géron",
+    "genre": "Artificial Intelligence",
+    "total_copies": 93,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10126",
+    "title": "AI Superpowers (Ed. 4)",
+    "author": "Ethem Alpaydin",
+    "genre": "Artificial Intelligence",
+    "total_copies": 65,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10127",
+    "title": "Explainable AI in Practice (Ed. 4)",
+    "author": "Sebastian Raschka",
+    "genre": "Artificial Intelligence",
+    "total_copies": 82,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10128",
+    "title": "Deep Learning for Vision (Ed. 4)",
+    "author": "Andrew Ng",
+    "genre": "Artificial Intelligence",
+    "total_copies": 95,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10129",
+    "title": "Artificial Intelligence: A Modern Approach (Ed. 5)",
+    "author": "Stuart Russell & Peter Norvig",
+    "genre": "Artificial Intelligence",
+    "total_copies": 69,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10130",
+    "title": "Deep Learning (Ed. 5)",
+    "author": "Ian Goodfellow, Yoshua Bengio",
+    "genre": "Artificial Intelligence",
+    "total_copies": 79,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10131",
+    "title": "Pattern Recognition and Machine Learning (Ed. 5)",
+    "author": "Christopher M. Bishop",
+    "genre": "Artificial Intelligence",
+    "total_copies": 68,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10132",
+    "title": "Machine Learning (Ed. 5)",
+    "author": "Tom M. Mitchell",
+    "genre": "Artificial Intelligence",
+    "total_copies": 68,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10133",
+    "title": "Clean Code",
+    "author": "Robert C. Martin (Uncle Bob)",
+    "genre": "Software Engineering",
+    "total_copies": 73,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10134",
+    "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "author": "Erich Gamma, Richard Helm (Gang of Four)",
+    "genre": "Software Engineering",
+    "total_copies": 55,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10135",
+    "title": "The Mythical Man-Month",
+    "author": "Frederick P. Brooks Jr.",
+    "genre": "Software Engineering",
+    "total_copies": 65,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10136",
+    "title": "Code Complete",
+    "author": "Steve McConnell",
+    "genre": "Software Engineering",
+    "total_copies": 78,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10137",
+    "title": "Refactoring: Improving the Design of Existing Code",
+    "author": "Martin Fowler",
+    "genre": "Software Engineering",
+    "total_copies": 98,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10138",
+    "title": "The DevOps Handbook",
+    "author": "Gene Kim & Jez Humble",
+    "genre": "Software Engineering",
+    "total_copies": 54,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10139",
+    "title": "Extreme Programming Explained",
+    "author": "Kent Beck",
+    "genre": "Software Engineering",
+    "total_copies": 69,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10140",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "genre": "Software Engineering",
+    "total_copies": 65,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10141",
+    "title": "Building Microservices",
+    "author": "Sam Newman",
+    "genre": "Software Engineering",
+    "total_copies": 91,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10142",
+    "title": "Working Effectively with Legacy Code",
+    "author": "Michael Feathers",
+    "genre": "Software Engineering",
+    "total_copies": 84,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10143",
+    "title": "Software Architecture in Practice",
+    "author": "Robert C. Martin (Uncle Bob)",
+    "genre": "Software Engineering",
+    "total_copies": 62,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10144",
+    "title": "Clean Architecture",
+    "author": "Erich Gamma, Richard Helm (Gang of Four)",
+    "genre": "Software Engineering",
+    "total_copies": 69,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10145",
+    "title": "Domain-Driven Design",
+    "author": "Frederick P. Brooks Jr.",
+    "genre": "Software Engineering",
+    "total_copies": 98,
+    "available_copies": 96
+  },
+  {
+    "book_id": "BK10146",
+    "title": "Head First Design Patterns",
+    "author": "Steve McConnell",
+    "genre": "Software Engineering",
+    "total_copies": 79,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10147",
+    "title": "Release It! Design and Deploy Production-Ready Software",
+    "author": "Martin Fowler",
+    "genre": "Software Engineering",
+    "total_copies": 53,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10148",
+    "title": "Continuous Delivery",
+    "author": "Gene Kim & Jez Humble",
+    "genre": "Software Engineering",
+    "total_copies": 94,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10149",
+    "title": "Site Reliability Engineering",
+    "author": "Kent Beck",
+    "genre": "Software Engineering",
+    "total_copies": 81,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10150",
+    "title": "System Design Interview Guide",
+    "author": "Andrew Hunt & David Thomas",
+    "genre": "Software Engineering",
+    "total_copies": 89,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10151",
+    "title": "Software Engineering: A Practitioner's Approach",
+    "author": "Sam Newman",
+    "genre": "Software Engineering",
+    "total_copies": 87,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10152",
+    "title": "Test-Driven Development",
+    "author": "Michael Feathers",
+    "genre": "Software Engineering",
+    "total_copies": 50,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10153",
+    "title": "Clean Code (Ed. 4)",
+    "author": "Robert C. Martin (Uncle Bob)",
+    "genre": "Software Engineering",
+    "total_copies": 59,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10154",
+    "title": "Design Patterns: Elements of Reusable Object-Oriented Software (Ed. 4)",
+    "author": "Erich Gamma, Richard Helm (Gang of Four)",
+    "genre": "Software Engineering",
+    "total_copies": 50,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10155",
+    "title": "The Mythical Man-Month (Ed. 4)",
+    "author": "Frederick P. Brooks Jr.",
+    "genre": "Software Engineering",
+    "total_copies": 81,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10156",
+    "title": "Code Complete (Ed. 4)",
+    "author": "Steve McConnell",
+    "genre": "Software Engineering",
+    "total_copies": 52,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10157",
+    "title": "Refactoring: Improving the Design of Existing Code (Ed. 4)",
+    "author": "Martin Fowler",
+    "genre": "Software Engineering",
+    "total_copies": 76,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10158",
+    "title": "The DevOps Handbook (Ed. 4)",
+    "author": "Gene Kim & Jez Humble",
+    "genre": "Software Engineering",
+    "total_copies": 81,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10159",
+    "title": "Extreme Programming Explained (Ed. 4)",
+    "author": "Kent Beck",
+    "genre": "Software Engineering",
+    "total_copies": 69,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10160",
+    "title": "The Pragmatic Programmer (Ed. 4)",
+    "author": "Andrew Hunt & David Thomas",
+    "genre": "Software Engineering",
+    "total_copies": 82,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10161",
+    "title": "Building Microservices (Ed. 4)",
+    "author": "Sam Newman",
+    "genre": "Software Engineering",
+    "total_copies": 60,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10162",
+    "title": "Working Effectively with Legacy Code (Ed. 4)",
+    "author": "Michael Feathers",
+    "genre": "Software Engineering",
+    "total_copies": 59,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10163",
+    "title": "Software Architecture in Practice (Ed. 4)",
+    "author": "Robert C. Martin (Uncle Bob)",
+    "genre": "Software Engineering",
+    "total_copies": 80,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10164",
+    "title": "Clean Architecture (Ed. 4)",
+    "author": "Erich Gamma, Richard Helm (Gang of Four)",
+    "genre": "Software Engineering",
+    "total_copies": 93,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10165",
+    "title": "Domain-Driven Design (Ed. 4)",
+    "author": "Frederick P. Brooks Jr.",
+    "genre": "Software Engineering",
+    "total_copies": 84,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10166",
+    "title": "Head First Design Patterns (Ed. 4)",
+    "author": "Steve McConnell",
+    "genre": "Software Engineering",
+    "total_copies": 85,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10167",
+    "title": "Release It! Design and Deploy Production-Ready Software (Ed. 4)",
+    "author": "Martin Fowler",
+    "genre": "Software Engineering",
+    "total_copies": 95,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10168",
+    "title": "Continuous Delivery (Ed. 4)",
+    "author": "Gene Kim & Jez Humble",
+    "genre": "Software Engineering",
+    "total_copies": 54,
+    "available_copies": 43
+  },
+  {
+    "book_id": "BK10169",
+    "title": "Site Reliability Engineering (Ed. 4)",
+    "author": "Kent Beck",
+    "genre": "Software Engineering",
+    "total_copies": 52,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10170",
+    "title": "System Design Interview Guide (Ed. 4)",
+    "author": "Andrew Hunt & David Thomas",
+    "genre": "Software Engineering",
+    "total_copies": 65,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10171",
+    "title": "Software Engineering: A Practitioner's Approach (Ed. 4)",
+    "author": "Sam Newman",
+    "genre": "Software Engineering",
+    "total_copies": 94,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10172",
+    "title": "Test-Driven Development (Ed. 4)",
+    "author": "Michael Feathers",
+    "genre": "Software Engineering",
+    "total_copies": 50,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10173",
+    "title": "Clean Code (Ed. 5)",
+    "author": "Robert C. Martin (Uncle Bob)",
+    "genre": "Software Engineering",
+    "total_copies": 80,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10174",
+    "title": "Design Patterns: Elements of Reusable Object-Oriented Software (Ed. 5)",
+    "author": "Erich Gamma, Richard Helm (Gang of Four)",
+    "genre": "Software Engineering",
+    "total_copies": 52,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10175",
+    "title": "The Mythical Man-Month (Ed. 5)",
+    "author": "Frederick P. Brooks Jr.",
+    "genre": "Software Engineering",
+    "total_copies": 84,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10176",
+    "title": "Code Complete (Ed. 5)",
+    "author": "Steve McConnell",
+    "genre": "Software Engineering",
+    "total_copies": 80,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10177",
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "genre": "Web Development",
+    "total_copies": 83,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10178",
+    "title": "HTML & CSS: Design and Build Websites",
+    "author": "Jon Duckett",
+    "genre": "Web Development",
+    "total_copies": 87,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10179",
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "genre": "Web Development",
+    "total_copies": 76,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10180",
+    "title": "Developing Backbone.js Applications",
+    "author": "Addy Osmani",
+    "genre": "Web Development",
+    "total_copies": 93,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10181",
+    "title": "JavaScript: The Good Parts",
+    "author": "Stoyan Stefanov",
+    "genre": "Web Development",
+    "total_copies": 73,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10182",
+    "title": "JavaScript: The Definitive Guide",
+    "author": "David Flanagan",
+    "genre": "Web Development",
+    "total_copies": 87,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10183",
+    "title": "The Road to React",
+    "author": "Robin Wieruch",
+    "genre": "Web Development",
+    "total_copies": 73,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10184",
+    "title": "Programming JavaScript Applications",
+    "author": "Eric Elliott",
+    "genre": "Web Development",
+    "total_copies": 81,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10185",
+    "title": "Learning React",
+    "author": "Alex Banks & Eve Porcello",
+    "genre": "Web Development",
+    "total_copies": 94,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10186",
+    "title": "Full-Stack React, TypeScript, and Node",
+    "author": "Flavio Copes",
+    "genre": "Web Development",
+    "total_copies": 60,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10187",
+    "title": "CSS Secrets",
+    "author": "Marijn Haverbeke",
+    "genre": "Web Development",
+    "total_copies": 51,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10188",
+    "title": "Node.js Design Patterns",
+    "author": "Jon Duckett",
+    "genre": "Web Development",
+    "total_copies": 71,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10189",
+    "title": "Express.js in Action",
+    "author": "Kyle Simpson",
+    "genre": "Web Development",
+    "total_copies": 71,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10190",
+    "title": "Vue.js Up and Running",
+    "author": "Addy Osmani",
+    "genre": "Web Development",
+    "total_copies": 61,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10191",
+    "title": "Next.js Quick Start",
+    "author": "Stoyan Stefanov",
+    "genre": "Web Development",
+    "total_copies": 67,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10192",
+    "title": "RESTful Web API Design",
+    "author": "David Flanagan",
+    "genre": "Web Development",
+    "total_copies": 76,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10193",
+    "title": "Web Development with Node & Express",
+    "author": "Robin Wieruch",
+    "genre": "Web Development",
+    "total_copies": 64,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10194",
+    "title": "Modern Web Architecture",
+    "author": "Eric Elliott",
+    "genre": "Web Development",
+    "total_copies": 98,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10195",
+    "title": "Tailwind CSS in Depth",
+    "author": "Alex Banks & Eve Porcello",
+    "genre": "Web Development",
+    "total_copies": 75,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10196",
+    "title": "TypeScript Handbook",
+    "author": "Flavio Copes",
+    "genre": "Web Development",
+    "total_copies": 94,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10197",
+    "title": "Eloquent JavaScript (Ed. 4)",
+    "author": "Marijn Haverbeke",
+    "genre": "Web Development",
+    "total_copies": 51,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10198",
+    "title": "HTML & CSS: Design and Build Websites (Ed. 4)",
+    "author": "Jon Duckett",
+    "genre": "Web Development",
+    "total_copies": 65,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10199",
+    "title": "You Don't Know JS (Ed. 4)",
+    "author": "Kyle Simpson",
+    "genre": "Web Development",
+    "total_copies": 62,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10200",
+    "title": "Developing Backbone.js Applications (Ed. 4)",
+    "author": "Addy Osmani",
+    "genre": "Web Development",
+    "total_copies": 72,
+    "available_copies": 71
+  },
+  {
+    "book_id": "BK10201",
+    "title": "JavaScript: The Good Parts (Ed. 4)",
+    "author": "Stoyan Stefanov",
+    "genre": "Web Development",
+    "total_copies": 83,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10202",
+    "title": "JavaScript: The Definitive Guide (Ed. 4)",
+    "author": "David Flanagan",
+    "genre": "Web Development",
+    "total_copies": 77,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10203",
+    "title": "The Road to React (Ed. 4)",
+    "author": "Robin Wieruch",
+    "genre": "Web Development",
+    "total_copies": 97,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10204",
+    "title": "Programming JavaScript Applications (Ed. 4)",
+    "author": "Eric Elliott",
+    "genre": "Web Development",
+    "total_copies": 87,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10205",
+    "title": "Learning React (Ed. 4)",
+    "author": "Alex Banks & Eve Porcello",
+    "genre": "Web Development",
+    "total_copies": 59,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10206",
+    "title": "Full-Stack React, TypeScript, and Node (Ed. 4)",
+    "author": "Flavio Copes",
+    "genre": "Web Development",
+    "total_copies": 89,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10207",
+    "title": "CSS Secrets (Ed. 4)",
+    "author": "Marijn Haverbeke",
+    "genre": "Web Development",
+    "total_copies": 56,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10208",
+    "title": "Node.js Design Patterns (Ed. 4)",
+    "author": "Jon Duckett",
+    "genre": "Web Development",
+    "total_copies": 56,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10209",
+    "title": "Express.js in Action (Ed. 4)",
+    "author": "Kyle Simpson",
+    "genre": "Web Development",
+    "total_copies": 55,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10210",
+    "title": "Vue.js Up and Running (Ed. 4)",
+    "author": "Addy Osmani",
+    "genre": "Web Development",
+    "total_copies": 95,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10211",
+    "title": "Next.js Quick Start (Ed. 4)",
+    "author": "Stoyan Stefanov",
+    "genre": "Web Development",
+    "total_copies": 56,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10212",
+    "title": "RESTful Web API Design (Ed. 4)",
+    "author": "David Flanagan",
+    "genre": "Web Development",
+    "total_copies": 60,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10213",
+    "title": "Web Development with Node & Express (Ed. 4)",
+    "author": "Robin Wieruch",
+    "genre": "Web Development",
+    "total_copies": 85,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10214",
+    "title": "Modern Web Architecture (Ed. 4)",
+    "author": "Eric Elliott",
+    "genre": "Web Development",
+    "total_copies": 93,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10215",
+    "title": "Tailwind CSS in Depth (Ed. 4)",
+    "author": "Alex Banks & Eve Porcello",
+    "genre": "Web Development",
+    "total_copies": 80,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10216",
+    "title": "TypeScript Handbook (Ed. 4)",
+    "author": "Flavio Copes",
+    "genre": "Web Development",
+    "total_copies": 79,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10217",
+    "title": "Eloquent JavaScript (Ed. 5)",
+    "author": "Marijn Haverbeke",
+    "genre": "Web Development",
+    "total_copies": 89,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10218",
+    "title": "HTML & CSS: Design and Build Websites (Ed. 5)",
+    "author": "Jon Duckett",
+    "genre": "Web Development",
+    "total_copies": 62,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10219",
+    "title": "You Don't Know JS (Ed. 5)",
+    "author": "Kyle Simpson",
+    "genre": "Web Development",
+    "total_copies": 93,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10220",
+    "title": "Developing Backbone.js Applications (Ed. 5)",
+    "author": "Addy Osmani",
+    "genre": "Web Development",
+    "total_copies": 78,
+    "available_copies": 71
+  },
+  {
+    "book_id": "BK10221",
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz, Peter Galvin",
+    "genre": "Operating Systems",
+    "total_copies": 62,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10222",
+    "title": "Modern Operating Systems",
+    "author": "Andrew S. Tanenbaum",
+    "genre": "Operating Systems",
+    "total_copies": 97,
+    "available_copies": 95
+  },
+  {
+    "book_id": "BK10223",
+    "title": "Operating Systems: Internals and Design Principles",
+    "author": "William Stallings",
+    "genre": "Operating Systems",
+    "total_copies": 50,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10224",
+    "title": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau",
+    "genre": "Operating Systems",
+    "total_copies": 58,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10225",
+    "title": "Advanced Programming in the UNIX Environment",
+    "author": "W. Richard Stevens",
+    "genre": "Operating Systems",
+    "total_copies": 99,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10226",
+    "title": "Linux Kernel Development",
+    "author": "Robert Love",
+    "genre": "Operating Systems",
+    "total_copies": 98,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10227",
+    "title": "The Design of the UNIX Operating System",
+    "author": "Maurice J. Bach",
+    "genre": "Operating Systems",
+    "total_copies": 68,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10228",
+    "title": "Understanding the Linux Kernel",
+    "author": "Jonathan Corbet",
+    "genre": "Operating Systems",
+    "total_copies": 66,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10229",
+    "title": "The Practice of Programming",
+    "author": "Brian W. Kernighan",
+    "genre": "Operating Systems",
+    "total_copies": 88,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10230",
+    "title": "UNIX Systems for Modern Architecture",
+    "author": "Uresh Vahalia",
+    "genre": "Operating Systems",
+    "total_copies": 59,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10231",
+    "title": "Operating Systems Design and Implementation",
+    "author": "Abraham Silberschatz, Peter Galvin",
+    "genre": "Operating Systems",
+    "total_copies": 89,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10232",
+    "title": "Windows Internals",
+    "author": "Andrew S. Tanenbaum",
+    "genre": "Operating Systems",
+    "total_copies": 79,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10233",
+    "title": "Linux Programming Interface",
+    "author": "William Stallings",
+    "genre": "Operating Systems",
+    "total_copies": 69,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10234",
+    "title": "Real-Time Operating Systems",
+    "author": "Remzi H. Arpaci-Dusseau",
+    "genre": "Operating Systems",
+    "total_copies": 69,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10235",
+    "title": "Distributed Systems: Principles and Paradigms",
+    "author": "W. Richard Stevens",
+    "genre": "Operating Systems",
+    "total_copies": 88,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10236",
+    "title": "Embedded Linux Systems",
+    "author": "Robert Love",
+    "genre": "Operating Systems",
+    "total_copies": 86,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10237",
+    "title": "POSIX Programmers Guide",
+    "author": "Maurice J. Bach",
+    "genre": "Operating Systems",
+    "total_copies": 67,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10238",
+    "title": "Container Internals",
+    "author": "Jonathan Corbet",
+    "genre": "Operating Systems",
+    "total_copies": 71,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10239",
+    "title": "Kernel Programming in C",
+    "author": "Brian W. Kernighan",
+    "genre": "Operating Systems",
+    "total_copies": 89,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10240",
+    "title": "Virtualization & Cloud Hypervisors",
+    "author": "Uresh Vahalia",
+    "genre": "Operating Systems",
+    "total_copies": 92,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10241",
+    "title": "Operating System Concepts (Ed. 4)",
+    "author": "Abraham Silberschatz, Peter Galvin",
+    "genre": "Operating Systems",
+    "total_copies": 94,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10242",
+    "title": "Modern Operating Systems (Ed. 4)",
+    "author": "Andrew S. Tanenbaum",
+    "genre": "Operating Systems",
+    "total_copies": 91,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10243",
+    "title": "Operating Systems: Internals and Design Principles (Ed. 4)",
+    "author": "William Stallings",
+    "genre": "Operating Systems",
+    "total_copies": 91,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10244",
+    "title": "Operating Systems: Three Easy Pieces (Ed. 4)",
+    "author": "Remzi H. Arpaci-Dusseau",
+    "genre": "Operating Systems",
+    "total_copies": 97,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10245",
+    "title": "Advanced Programming in the UNIX Environment (Ed. 4)",
+    "author": "W. Richard Stevens",
+    "genre": "Operating Systems",
+    "total_copies": 69,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10246",
+    "title": "Linux Kernel Development (Ed. 4)",
+    "author": "Robert Love",
+    "genre": "Operating Systems",
+    "total_copies": 99,
+    "available_copies": 98
+  },
+  {
+    "book_id": "BK10247",
+    "title": "The Design of the UNIX Operating System (Ed. 4)",
+    "author": "Maurice J. Bach",
+    "genre": "Operating Systems",
+    "total_copies": 65,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10248",
+    "title": "Understanding the Linux Kernel (Ed. 4)",
+    "author": "Jonathan Corbet",
+    "genre": "Operating Systems",
+    "total_copies": 99,
+    "available_copies": 96
+  },
+  {
+    "book_id": "BK10249",
+    "title": "The Practice of Programming (Ed. 4)",
+    "author": "Brian W. Kernighan",
+    "genre": "Operating Systems",
+    "total_copies": 63,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10250",
+    "title": "UNIX Systems for Modern Architecture (Ed. 4)",
+    "author": "Uresh Vahalia",
+    "genre": "Operating Systems",
+    "total_copies": 92,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10251",
+    "title": "Operating Systems Design and Implementation (Ed. 4)",
+    "author": "Abraham Silberschatz, Peter Galvin",
+    "genre": "Operating Systems",
+    "total_copies": 62,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10252",
+    "title": "Windows Internals (Ed. 4)",
+    "author": "Andrew S. Tanenbaum",
+    "genre": "Operating Systems",
+    "total_copies": 70,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10253",
+    "title": "Linux Programming Interface (Ed. 4)",
+    "author": "William Stallings",
+    "genre": "Operating Systems",
+    "total_copies": 99,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10254",
+    "title": "Real-Time Operating Systems (Ed. 4)",
+    "author": "Remzi H. Arpaci-Dusseau",
+    "genre": "Operating Systems",
+    "total_copies": 96,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10255",
+    "title": "Distributed Systems: Principles and Paradigms (Ed. 4)",
+    "author": "W. Richard Stevens",
+    "genre": "Operating Systems",
+    "total_copies": 100,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10256",
+    "title": "Embedded Linux Systems (Ed. 4)",
+    "author": "Robert Love",
+    "genre": "Operating Systems",
+    "total_copies": 75,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10257",
+    "title": "POSIX Programmers Guide (Ed. 4)",
+    "author": "Maurice J. Bach",
+    "genre": "Operating Systems",
+    "total_copies": 90,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10258",
+    "title": "Container Internals (Ed. 4)",
+    "author": "Jonathan Corbet",
+    "genre": "Operating Systems",
+    "total_copies": 84,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10259",
+    "title": "Kernel Programming in C (Ed. 4)",
+    "author": "Brian W. Kernighan",
+    "genre": "Operating Systems",
+    "total_copies": 64,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10260",
+    "title": "Virtualization & Cloud Hypervisors (Ed. 4)",
+    "author": "Uresh Vahalia",
+    "genre": "Operating Systems",
+    "total_copies": 76,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10261",
+    "title": "Operating System Concepts (Ed. 5)",
+    "author": "Abraham Silberschatz, Peter Galvin",
+    "genre": "Operating Systems",
+    "total_copies": 69,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10262",
+    "title": "Modern Operating Systems (Ed. 5)",
+    "author": "Andrew S. Tanenbaum",
+    "genre": "Operating Systems",
+    "total_copies": 72,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10263",
+    "title": "Operating Systems: Internals and Design Principles (Ed. 5)",
+    "author": "William Stallings",
+    "genre": "Operating Systems",
+    "total_copies": 71,
+    "available_copies": 71
+  },
+  {
+    "book_id": "BK10264",
+    "title": "Operating Systems: Three Easy Pieces (Ed. 5)",
+    "author": "Remzi H. Arpaci-Dusseau",
+    "genre": "Operating Systems",
+    "total_copies": 64,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10265",
+    "title": "Cryptography and Network Security",
+    "author": "William Stallings",
+    "genre": "Cybersecurity",
+    "total_copies": 55,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10266",
+    "title": "Applied Cryptography",
+    "author": "Bruce Schneier",
+    "genre": "Cybersecurity",
+    "total_copies": 63,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10267",
+    "title": "Information Security Principles and Practice",
+    "author": "Mark Stamp",
+    "genre": "Cybersecurity",
+    "total_copies": 93,
+    "available_copies": 88
+  },
+  {
+    "book_id": "BK10268",
+    "title": "Violent Python",
+    "author": "Georgia Weidman",
+    "genre": "Cybersecurity",
+    "total_copies": 79,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10269",
+    "title": "The Web Application Hacker's Handbook",
+    "author": "Jon Erickson",
+    "genre": "Cybersecurity",
+    "total_copies": 99,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10270",
+    "title": "Network Security Essentials",
+    "author": "Peter Kim",
+    "genre": "Cybersecurity",
+    "total_copies": 100,
+    "available_copies": 97
+  },
+  {
+    "book_id": "BK10271",
+    "title": "Practical Malware Analysis",
+    "author": "Michael E. Whitman",
+    "genre": "Cybersecurity",
+    "total_copies": 58,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10272",
+    "title": "Computer Security: Art and Science",
+    "author": "Ross J. Anderson",
+    "genre": "Cybersecurity",
+    "total_copies": 85,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10273",
+    "title": "Ethical Hacking Essentials",
+    "author": "Dafydd Stuttard",
+    "genre": "Cybersecurity",
+    "total_copies": 80,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10274",
+    "title": "Penetration Testing: A Hands-On Introduction",
+    "author": "Chris Sanders",
+    "genre": "Cybersecurity",
+    "total_copies": 95,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10275",
+    "title": "Social Engineering: The Science of Human Hacking",
+    "author": "William Stallings",
+    "genre": "Cybersecurity",
+    "total_copies": 60,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10276",
+    "title": "Defensive Security Operations",
+    "author": "Bruce Schneier",
+    "genre": "Cybersecurity",
+    "total_copies": 65,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10277",
+    "title": "Threat Modeling",
+    "author": "Mark Stamp",
+    "genre": "Cybersecurity",
+    "total_copies": 64,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10278",
+    "title": "Blue Team Handbook",
+    "author": "Georgia Weidman",
+    "genre": "Cybersecurity",
+    "total_copies": 59,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10279",
+    "title": "Red Team Field Manual",
+    "author": "Jon Erickson",
+    "genre": "Cybersecurity",
+    "total_copies": 79,
+    "available_copies": 72
+  },
+  {
+    "book_id": "BK10280",
+    "title": "Wireshark Network Analysis",
+    "author": "Peter Kim",
+    "genre": "Cybersecurity",
+    "total_copies": 70,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10281",
+    "title": "Metasploit: The Penetration Tester's Guide",
+    "author": "Michael E. Whitman",
+    "genre": "Cybersecurity",
+    "total_copies": 69,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10282",
+    "title": "Digital Forensics & Incident Response",
+    "author": "Ross J. Anderson",
+    "genre": "Cybersecurity",
+    "total_copies": 71,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10283",
+    "title": "Cloud Security Foundations",
+    "author": "Dafydd Stuttard",
+    "genre": "Cybersecurity",
+    "total_copies": 62,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10284",
+    "title": "Zero Trust Architecture",
+    "author": "Chris Sanders",
+    "genre": "Cybersecurity",
+    "total_copies": 82,
+    "available_copies": 72
+  },
+  {
+    "book_id": "BK10285",
+    "title": "Cryptography and Network Security (Ed. 4)",
+    "author": "William Stallings",
+    "genre": "Cybersecurity",
+    "total_copies": 68,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10286",
+    "title": "Applied Cryptography (Ed. 4)",
+    "author": "Bruce Schneier",
+    "genre": "Cybersecurity",
+    "total_copies": 56,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10287",
+    "title": "Information Security Principles and Practice (Ed. 4)",
+    "author": "Mark Stamp",
+    "genre": "Cybersecurity",
+    "total_copies": 91,
+    "available_copies": 91
+  },
+  {
+    "book_id": "BK10288",
+    "title": "Violent Python (Ed. 4)",
+    "author": "Georgia Weidman",
+    "genre": "Cybersecurity",
+    "total_copies": 67,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10289",
+    "title": "The Web Application Hacker's Handbook (Ed. 4)",
+    "author": "Jon Erickson",
+    "genre": "Cybersecurity",
+    "total_copies": 55,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10290",
+    "title": "Network Security Essentials (Ed. 4)",
+    "author": "Peter Kim",
+    "genre": "Cybersecurity",
+    "total_copies": 92,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10291",
+    "title": "Practical Malware Analysis (Ed. 4)",
+    "author": "Michael E. Whitman",
+    "genre": "Cybersecurity",
+    "total_copies": 63,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10292",
+    "title": "Computer Security: Art and Science (Ed. 4)",
+    "author": "Ross J. Anderson",
+    "genre": "Cybersecurity",
+    "total_copies": 53,
+    "available_copies": 43
+  },
+  {
+    "book_id": "BK10293",
+    "title": "Ethical Hacking Essentials (Ed. 4)",
+    "author": "Dafydd Stuttard",
+    "genre": "Cybersecurity",
+    "total_copies": 67,
+    "available_copies": 57
+  },
+  {
+    "book_id": "BK10294",
+    "title": "Penetration Testing: A Hands-On Introduction (Ed. 4)",
+    "author": "Chris Sanders",
+    "genre": "Cybersecurity",
+    "total_copies": 81,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10295",
+    "title": "Social Engineering: The Science of Human Hacking (Ed. 4)",
+    "author": "William Stallings",
+    "genre": "Cybersecurity",
+    "total_copies": 68,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10296",
+    "title": "Defensive Security Operations (Ed. 4)",
+    "author": "Bruce Schneier",
+    "genre": "Cybersecurity",
+    "total_copies": 98,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10297",
+    "title": "Threat Modeling (Ed. 4)",
+    "author": "Mark Stamp",
+    "genre": "Cybersecurity",
+    "total_copies": 74,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10298",
+    "title": "Blue Team Handbook (Ed. 4)",
+    "author": "Georgia Weidman",
+    "genre": "Cybersecurity",
+    "total_copies": 90,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10299",
+    "title": "Red Team Field Manual (Ed. 4)",
+    "author": "Jon Erickson",
+    "genre": "Cybersecurity",
+    "total_copies": 75,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10300",
+    "title": "Wireshark Network Analysis (Ed. 4)",
+    "author": "Peter Kim",
+    "genre": "Cybersecurity",
+    "total_copies": 97,
+    "available_copies": 88
+  },
+  {
+    "book_id": "BK10301",
+    "title": "Metasploit: The Penetration Tester's Guide (Ed. 4)",
+    "author": "Michael E. Whitman",
+    "genre": "Cybersecurity",
+    "total_copies": 99,
+    "available_copies": 96
+  },
+  {
+    "book_id": "BK10302",
+    "title": "Digital Forensics & Incident Response (Ed. 4)",
+    "author": "Ross J. Anderson",
+    "genre": "Cybersecurity",
+    "total_copies": 66,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10303",
+    "title": "Cloud Security Foundations (Ed. 4)",
+    "author": "Dafydd Stuttard",
+    "genre": "Cybersecurity",
+    "total_copies": 52,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10304",
+    "title": "Zero Trust Architecture (Ed. 4)",
+    "author": "Chris Sanders",
+    "genre": "Cybersecurity",
+    "total_copies": 66,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10305",
+    "title": "Cryptography and Network Security (Ed. 5)",
+    "author": "William Stallings",
+    "genre": "Cybersecurity",
+    "total_copies": 96,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10306",
+    "title": "Applied Cryptography (Ed. 5)",
+    "author": "Bruce Schneier",
+    "genre": "Cybersecurity",
+    "total_copies": 57,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10307",
+    "title": "Information Security Principles and Practice (Ed. 5)",
+    "author": "Mark Stamp",
+    "genre": "Cybersecurity",
+    "total_copies": 71,
+    "available_copies": 71
+  },
+  {
+    "book_id": "BK10308",
+    "title": "Violent Python (Ed. 5)",
+    "author": "Georgia Weidman",
+    "genre": "Cybersecurity",
+    "total_copies": 83,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10309",
+    "title": "Designing Distributed Systems",
+    "author": "Brendan Burns",
+    "genre": "Cloud Computing",
+    "total_copies": 95,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10310",
+    "title": "AWS Certified Solutions Architect Study Guide",
+    "author": "Nirmal Sharma",
+    "genre": "Cloud Computing",
+    "total_copies": 64,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10311",
+    "title": "The Phoenix Project",
+    "author": "Gene Kim",
+    "genre": "Cloud Computing",
+    "total_copies": 89,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10312",
+    "title": "Kubernetes Up & Running",
+    "author": "Kelsey Hightower",
+    "genre": "Cloud Computing",
+    "total_copies": 82,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10313",
+    "title": "Cloud Native DevOps with Kubernetes",
+    "author": "John Arundel",
+    "genre": "Cloud Computing",
+    "total_copies": 90,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10314",
+    "title": "Architecting the Cloud",
+    "author": "Adrian Cockcroft",
+    "genre": "Cloud Computing",
+    "total_copies": 77,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10315",
+    "title": "Cloud Computing: Concepts, Technology & Architecture",
+    "author": "David S. Linthicum",
+    "genre": "Cloud Computing",
+    "total_copies": 90,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10316",
+    "title": "Database Solutions for Cloud",
+    "author": "Miles Ward",
+    "genre": "Cloud Computing",
+    "total_copies": 95,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10317",
+    "title": "Terraform: Up & Running",
+    "author": "Baron Schwartz",
+    "genre": "Cloud Computing",
+    "total_copies": 88,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10318",
+    "title": "Microservices Architecture",
+    "author": "Joe Beda",
+    "genre": "Cloud Computing",
+    "total_copies": 94,
+    "available_copies": 91
+  },
+  {
+    "book_id": "BK10319",
+    "title": "Serverless Architectures on AWS",
+    "author": "Brendan Burns",
+    "genre": "Cloud Computing",
+    "total_copies": 66,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10320",
+    "title": "Azure Architecture Handbook",
+    "author": "Nirmal Sharma",
+    "genre": "Cloud Computing",
+    "total_copies": 71,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10321",
+    "title": "Google Cloud Platform in Action",
+    "author": "Gene Kim",
+    "genre": "Cloud Computing",
+    "total_copies": 64,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10322",
+    "title": "Docker Deep Dive",
+    "author": "Kelsey Hightower",
+    "genre": "Cloud Computing",
+    "total_copies": 80,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10323",
+    "title": "Cloud Observability & Monitoring",
+    "author": "John Arundel",
+    "genre": "Cloud Computing",
+    "total_copies": 94,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10324",
+    "title": "Cloud Cost Optimization",
+    "author": "Adrian Cockcroft",
+    "genre": "Cloud Computing",
+    "total_copies": 60,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10325",
+    "title": "Hybrid Cloud Integration",
+    "author": "David S. Linthicum",
+    "genre": "Cloud Computing",
+    "total_copies": 84,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10326",
+    "title": "Chaos Engineering",
+    "author": "Miles Ward",
+    "genre": "Cloud Computing",
+    "total_copies": 59,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10327",
+    "title": "Event-Driven Architecture",
+    "author": "Baron Schwartz",
+    "genre": "Cloud Computing",
+    "total_copies": 70,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10328",
+    "title": "Service Mesh with Istio",
+    "author": "Joe Beda",
+    "genre": "Cloud Computing",
+    "total_copies": 66,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10329",
+    "title": "Designing Distributed Systems (Ed. 4)",
+    "author": "Brendan Burns",
+    "genre": "Cloud Computing",
+    "total_copies": 100,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10330",
+    "title": "AWS Certified Solutions Architect Study Guide (Ed. 4)",
+    "author": "Nirmal Sharma",
+    "genre": "Cloud Computing",
+    "total_copies": 63,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10331",
+    "title": "The Phoenix Project (Ed. 4)",
+    "author": "Gene Kim",
+    "genre": "Cloud Computing",
+    "total_copies": 57,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10332",
+    "title": "Kubernetes Up & Running (Ed. 4)",
+    "author": "Kelsey Hightower",
+    "genre": "Cloud Computing",
+    "total_copies": 70,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10333",
+    "title": "Cloud Native DevOps with Kubernetes (Ed. 4)",
+    "author": "John Arundel",
+    "genre": "Cloud Computing",
+    "total_copies": 66,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10334",
+    "title": "Architecting the Cloud (Ed. 4)",
+    "author": "Adrian Cockcroft",
+    "genre": "Cloud Computing",
+    "total_copies": 85,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10335",
+    "title": "Cloud Computing: Concepts, Technology & Architecture (Ed. 4)",
+    "author": "David S. Linthicum",
+    "genre": "Cloud Computing",
+    "total_copies": 67,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10336",
+    "title": "Database Solutions for Cloud (Ed. 4)",
+    "author": "Miles Ward",
+    "genre": "Cloud Computing",
+    "total_copies": 90,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10337",
+    "title": "Terraform: Up & Running (Ed. 4)",
+    "author": "Baron Schwartz",
+    "genre": "Cloud Computing",
+    "total_copies": 95,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10338",
+    "title": "Microservices Architecture (Ed. 4)",
+    "author": "Joe Beda",
+    "genre": "Cloud Computing",
+    "total_copies": 86,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10339",
+    "title": "Serverless Architectures on AWS (Ed. 4)",
+    "author": "Brendan Burns",
+    "genre": "Cloud Computing",
+    "total_copies": 75,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10340",
+    "title": "Azure Architecture Handbook (Ed. 4)",
+    "author": "Nirmal Sharma",
+    "genre": "Cloud Computing",
+    "total_copies": 100,
+    "available_copies": 90
+  },
+  {
+    "book_id": "BK10341",
+    "title": "Google Cloud Platform in Action (Ed. 4)",
+    "author": "Gene Kim",
+    "genre": "Cloud Computing",
+    "total_copies": 89,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10342",
+    "title": "Docker Deep Dive (Ed. 4)",
+    "author": "Kelsey Hightower",
+    "genre": "Cloud Computing",
+    "total_copies": 99,
+    "available_copies": 88
+  },
+  {
+    "book_id": "BK10343",
+    "title": "Cloud Observability & Monitoring (Ed. 4)",
+    "author": "John Arundel",
+    "genre": "Cloud Computing",
+    "total_copies": 98,
+    "available_copies": 96
+  },
+  {
+    "book_id": "BK10344",
+    "title": "Cloud Cost Optimization (Ed. 4)",
+    "author": "Adrian Cockcroft",
+    "genre": "Cloud Computing",
+    "total_copies": 72,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10345",
+    "title": "Hybrid Cloud Integration (Ed. 4)",
+    "author": "David S. Linthicum",
+    "genre": "Cloud Computing",
+    "total_copies": 71,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10346",
+    "title": "Chaos Engineering (Ed. 4)",
+    "author": "Miles Ward",
+    "genre": "Cloud Computing",
+    "total_copies": 56,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10347",
+    "title": "Event-Driven Architecture (Ed. 4)",
+    "author": "Baron Schwartz",
+    "genre": "Cloud Computing",
+    "total_copies": 53,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10348",
+    "title": "Service Mesh with Istio (Ed. 4)",
+    "author": "Joe Beda",
+    "genre": "Cloud Computing",
+    "total_copies": 77,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10349",
+    "title": "Designing Distributed Systems (Ed. 5)",
+    "author": "Brendan Burns",
+    "genre": "Cloud Computing",
+    "total_copies": 83,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10350",
+    "title": "AWS Certified Solutions Architect Study Guide (Ed. 5)",
+    "author": "Nirmal Sharma",
+    "genre": "Cloud Computing",
+    "total_copies": 63,
+    "available_copies": 57
+  },
+  {
+    "book_id": "BK10351",
+    "title": "The Phoenix Project (Ed. 5)",
+    "author": "Gene Kim",
+    "genre": "Cloud Computing",
+    "total_copies": 70,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10352",
+    "title": "Kubernetes Up & Running (Ed. 5)",
+    "author": "Kelsey Hightower",
+    "genre": "Cloud Computing",
+    "total_copies": 95,
+    "available_copies": 95
+  },
+  {
+    "book_id": "BK10353",
+    "title": "Microelectronic Circuits",
+    "author": "Adel S. Sedra & Kenneth C. Smith",
+    "genre": "Electronics Engg",
+    "total_copies": 95,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10354",
+    "title": "Electronic Devices and Circuit Theory",
+    "author": "Boylestad & Nashelsky",
+    "genre": "Electronics Engg",
+    "total_copies": 67,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10355",
+    "title": "Digital Design",
+    "author": "Morris Mano",
+    "genre": "Electronics Engg",
+    "total_copies": 74,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10356",
+    "title": "Digital Design: Principles and Practices",
+    "author": "John F. Wakerly",
+    "genre": "Electronics Engg",
+    "total_copies": 90,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10357",
+    "title": "Modern Digital Electronics",
+    "author": "R.P. Jain",
+    "genre": "Electronics Engg",
+    "total_copies": 96,
+    "available_copies": 96
+  },
+  {
+    "book_id": "BK10358",
+    "title": "A Textbook of Electrical Technology",
+    "author": "BL Theraja",
+    "genre": "Electronics Engg",
+    "total_copies": 61,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10359",
+    "title": "Communication Systems",
+    "author": "Simon Haykin",
+    "genre": "Electronics Engg",
+    "total_copies": 61,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10360",
+    "title": "Basic Electrical Engineering",
+    "author": "OP Gauba",
+    "genre": "Electronics Engg",
+    "total_copies": 75,
+    "available_copies": 71
+  },
+  {
+    "book_id": "BK10361",
+    "title": "Principles of Electronics",
+    "author": "VK Mehta",
+    "genre": "Electronics Engg",
+    "total_copies": 89,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10362",
+    "title": "Integrated Electronics",
+    "author": "Millman & Halkias",
+    "genre": "Electronics Engg",
+    "total_copies": 63,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10363",
+    "title": "Signals and Systems",
+    "author": "Adel S. Sedra & Kenneth C. Smith",
+    "genre": "Electronics Engg",
+    "total_copies": 97,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10364",
+    "title": "Linear Integrated Circuits",
+    "author": "Boylestad & Nashelsky",
+    "genre": "Electronics Engg",
+    "total_copies": 82,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10365",
+    "title": "VLSI Design Fundamentals",
+    "author": "Morris Mano",
+    "genre": "Electronics Engg",
+    "total_copies": 63,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10366",
+    "title": "Control Systems Engineering",
+    "author": "John F. Wakerly",
+    "genre": "Electronics Engg",
+    "total_copies": 62,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10367",
+    "title": "Power Electronics",
+    "author": "R.P. Jain",
+    "genre": "Electronics Engg",
+    "total_copies": 100,
+    "available_copies": 100
+  },
+  {
+    "book_id": "BK10368",
+    "title": "Electromagnetic Fields & Waves",
+    "author": "BL Theraja",
+    "genre": "Electronics Engg",
+    "total_copies": 55,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10369",
+    "title": "Embedded Systems Design",
+    "author": "Simon Haykin",
+    "genre": "Electronics Engg",
+    "total_copies": 83,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10370",
+    "title": "FPGA Prototyping",
+    "author": "OP Gauba",
+    "genre": "Electronics Engg",
+    "total_copies": 79,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10371",
+    "title": "Digital Signal Processing",
+    "author": "VK Mehta",
+    "genre": "Electronics Engg",
+    "total_copies": 96,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10372",
+    "title": "Optical Fiber Communications",
+    "author": "Millman & Halkias",
+    "genre": "Electronics Engg",
+    "total_copies": 58,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10373",
+    "title": "Microelectronic Circuits (Ed. 4)",
+    "author": "Adel S. Sedra & Kenneth C. Smith",
+    "genre": "Electronics Engg",
+    "total_copies": 87,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10374",
+    "title": "Electronic Devices and Circuit Theory (Ed. 4)",
+    "author": "Boylestad & Nashelsky",
+    "genre": "Electronics Engg",
+    "total_copies": 100,
+    "available_copies": 97
+  },
+  {
+    "book_id": "BK10375",
+    "title": "Digital Design (Ed. 4)",
+    "author": "Morris Mano",
+    "genre": "Electronics Engg",
+    "total_copies": 51,
+    "available_copies": 44
+  },
+  {
+    "book_id": "BK10376",
+    "title": "Digital Design: Principles and Practices (Ed. 4)",
+    "author": "John F. Wakerly",
+    "genre": "Electronics Engg",
+    "total_copies": 98,
+    "available_copies": 98
+  },
+  {
+    "book_id": "BK10377",
+    "title": "Modern Digital Electronics (Ed. 4)",
+    "author": "R.P. Jain",
+    "genre": "Electronics Engg",
+    "total_copies": 98,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10378",
+    "title": "A Textbook of Electrical Technology (Ed. 4)",
+    "author": "BL Theraja",
+    "genre": "Electronics Engg",
+    "total_copies": 87,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10379",
+    "title": "Communication Systems (Ed. 4)",
+    "author": "Simon Haykin",
+    "genre": "Electronics Engg",
+    "total_copies": 56,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10380",
+    "title": "Basic Electrical Engineering (Ed. 4)",
+    "author": "OP Gauba",
+    "genre": "Electronics Engg",
+    "total_copies": 74,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10381",
+    "title": "Principles of Electronics (Ed. 4)",
+    "author": "VK Mehta",
+    "genre": "Electronics Engg",
+    "total_copies": 55,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10382",
+    "title": "Integrated Electronics (Ed. 4)",
+    "author": "Millman & Halkias",
+    "genre": "Electronics Engg",
+    "total_copies": 93,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10383",
+    "title": "Signals and Systems (Ed. 4)",
+    "author": "Adel S. Sedra & Kenneth C. Smith",
+    "genre": "Electronics Engg",
+    "total_copies": 51,
+    "available_copies": 44
+  },
+  {
+    "book_id": "BK10384",
+    "title": "Linear Integrated Circuits (Ed. 4)",
+    "author": "Boylestad & Nashelsky",
+    "genre": "Electronics Engg",
+    "total_copies": 88,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10385",
+    "title": "VLSI Design Fundamentals (Ed. 4)",
+    "author": "Morris Mano",
+    "genre": "Electronics Engg",
+    "total_copies": 52,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10386",
+    "title": "Control Systems Engineering (Ed. 4)",
+    "author": "John F. Wakerly",
+    "genre": "Electronics Engg",
+    "total_copies": 58,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10387",
+    "title": "Power Electronics (Ed. 4)",
+    "author": "R.P. Jain",
+    "genre": "Electronics Engg",
+    "total_copies": 93,
+    "available_copies": 92
+  },
+  {
+    "book_id": "BK10388",
+    "title": "Electromagnetic Fields & Waves (Ed. 4)",
+    "author": "BL Theraja",
+    "genre": "Electronics Engg",
+    "total_copies": 93,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10389",
+    "title": "Embedded Systems Design (Ed. 4)",
+    "author": "Simon Haykin",
+    "genre": "Electronics Engg",
+    "total_copies": 100,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10390",
+    "title": "FPGA Prototyping (Ed. 4)",
+    "author": "OP Gauba",
+    "genre": "Electronics Engg",
+    "total_copies": 68,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10391",
+    "title": "Digital Signal Processing (Ed. 4)",
+    "author": "VK Mehta",
+    "genre": "Electronics Engg",
+    "total_copies": 56,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10392",
+    "title": "Optical Fiber Communications (Ed. 4)",
+    "author": "Millman & Halkias",
+    "genre": "Electronics Engg",
+    "total_copies": 66,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10393",
+    "title": "Microelectronic Circuits (Ed. 5)",
+    "author": "Adel S. Sedra & Kenneth C. Smith",
+    "genre": "Electronics Engg",
+    "total_copies": 79,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10394",
+    "title": "Electronic Devices and Circuit Theory (Ed. 5)",
+    "author": "Boylestad & Nashelsky",
+    "genre": "Electronics Engg",
+    "total_copies": 63,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10395",
+    "title": "Digital Design (Ed. 5)",
+    "author": "Morris Mano",
+    "genre": "Electronics Engg",
+    "total_copies": 71,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10396",
+    "title": "Digital Design: Principles and Practices (Ed. 5)",
+    "author": "John F. Wakerly",
+    "genre": "Electronics Engg",
+    "total_copies": 96,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10397",
+    "title": "A Textbook of Machine Design",
+    "author": "R.S. Khurmi & J.K. Gupta",
+    "genre": "Mechanical Engg",
+    "total_copies": 82,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10398",
+    "title": "Engineering Thermodynamics",
+    "author": "P.K. Nag",
+    "genre": "Mechanical Engg",
+    "total_copies": 70,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10399",
+    "title": "Design of Machine Elements",
+    "author": "V.B. Bhandari",
+    "genre": "Mechanical Engg",
+    "total_copies": 84,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10400",
+    "title": "Theory of Machines",
+    "author": "S.S. Rattan",
+    "genre": "Mechanical Engg",
+    "total_copies": 68,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10401",
+    "title": "Heat and Mass Transfer",
+    "author": "Yunus A. Çengel",
+    "genre": "Mechanical Engg",
+    "total_copies": 81,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10402",
+    "title": "Strength of Materials",
+    "author": "S. Ramamrutham",
+    "genre": "Mechanical Engg",
+    "total_copies": 79,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10403",
+    "title": "Thermal Engineering",
+    "author": "Rajput R.K.",
+    "genre": "Mechanical Engg",
+    "total_copies": 90,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10404",
+    "title": "Fluid Mechanics and Hydraulic Machines",
+    "author": "Sadhu Singh",
+    "genre": "Mechanical Engg",
+    "total_copies": 73,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10405",
+    "title": "Surveying Vol 1 & 2",
+    "author": "B.C. Punmia",
+    "genre": "Mechanical Engg",
+    "total_copies": 97,
+    "available_copies": 88
+  },
+  {
+    "book_id": "BK10406",
+    "title": "Production Engineering",
+    "author": "K.L. Narayana",
+    "genre": "Mechanical Engg",
+    "total_copies": 64,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10407",
+    "title": "Manufacturing Technology",
+    "author": "R.S. Khurmi & J.K. Gupta",
+    "genre": "Mechanical Engg",
+    "total_copies": 99,
+    "available_copies": 93
+  },
+  {
+    "book_id": "BK10408",
+    "title": "Internal Combustion Engines",
+    "author": "P.K. Nag",
+    "genre": "Mechanical Engg",
+    "total_copies": 52,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10409",
+    "title": "CAD/CAM Principles",
+    "author": "V.B. Bhandari",
+    "genre": "Mechanical Engg",
+    "total_copies": 74,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10410",
+    "title": "Robotics and Automation",
+    "author": "S.S. Rattan",
+    "genre": "Mechanical Engg",
+    "total_copies": 98,
+    "available_copies": 95
+  },
+  {
+    "book_id": "BK10411",
+    "title": "Finite Element Analysis",
+    "author": "Yunus A. Çengel",
+    "genre": "Mechanical Engg",
+    "total_copies": 100,
+    "available_copies": 96
+  },
+  {
+    "book_id": "BK10412",
+    "title": "Industrial Engineering & Management",
+    "author": "S. Ramamrutham",
+    "genre": "Mechanical Engg",
+    "total_copies": 96,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10413",
+    "title": "Refrigeration and Air Conditioning",
+    "author": "Rajput R.K.",
+    "genre": "Mechanical Engg",
+    "total_copies": 87,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10414",
+    "title": "Automobile Engineering",
+    "author": "Sadhu Singh",
+    "genre": "Mechanical Engg",
+    "total_copies": 86,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10415",
+    "title": "Kinematics of Machinery",
+    "author": "B.C. Punmia",
+    "genre": "Mechanical Engg",
+    "total_copies": 72,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10416",
+    "title": "Material Science and Metallurgy",
+    "author": "K.L. Narayana",
+    "genre": "Mechanical Engg",
+    "total_copies": 85,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10417",
+    "title": "A Textbook of Machine Design (Ed. 4)",
+    "author": "R.S. Khurmi & J.K. Gupta",
+    "genre": "Mechanical Engg",
+    "total_copies": 71,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10418",
+    "title": "Engineering Thermodynamics (Ed. 4)",
+    "author": "P.K. Nag",
+    "genre": "Mechanical Engg",
+    "total_copies": 62,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10419",
+    "title": "Design of Machine Elements (Ed. 4)",
+    "author": "V.B. Bhandari",
+    "genre": "Mechanical Engg",
+    "total_copies": 52,
+    "available_copies": 43
+  },
+  {
+    "book_id": "BK10420",
+    "title": "Theory of Machines (Ed. 4)",
+    "author": "S.S. Rattan",
+    "genre": "Mechanical Engg",
+    "total_copies": 91,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10421",
+    "title": "Heat and Mass Transfer (Ed. 4)",
+    "author": "Yunus A. Çengel",
+    "genre": "Mechanical Engg",
+    "total_copies": 78,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10422",
+    "title": "Strength of Materials (Ed. 4)",
+    "author": "S. Ramamrutham",
+    "genre": "Mechanical Engg",
+    "total_copies": 66,
+    "available_copies": 61
+  },
+  {
+    "book_id": "BK10423",
+    "title": "Thermal Engineering (Ed. 4)",
+    "author": "Rajput R.K.",
+    "genre": "Mechanical Engg",
+    "total_copies": 61,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10424",
+    "title": "Fluid Mechanics and Hydraulic Machines (Ed. 4)",
+    "author": "Sadhu Singh",
+    "genre": "Mechanical Engg",
+    "total_copies": 59,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10425",
+    "title": "Surveying Vol 1 & 2 (Ed. 4)",
+    "author": "B.C. Punmia",
+    "genre": "Mechanical Engg",
+    "total_copies": 60,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10426",
+    "title": "Production Engineering (Ed. 4)",
+    "author": "K.L. Narayana",
+    "genre": "Mechanical Engg",
+    "total_copies": 52,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10427",
+    "title": "Manufacturing Technology (Ed. 4)",
+    "author": "R.S. Khurmi & J.K. Gupta",
+    "genre": "Mechanical Engg",
+    "total_copies": 75,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10428",
+    "title": "Internal Combustion Engines (Ed. 4)",
+    "author": "P.K. Nag",
+    "genre": "Mechanical Engg",
+    "total_copies": 80,
+    "available_copies": 75
+  },
+  {
+    "book_id": "BK10429",
+    "title": "CAD/CAM Principles (Ed. 4)",
+    "author": "V.B. Bhandari",
+    "genre": "Mechanical Engg",
+    "total_copies": 90,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10430",
+    "title": "Robotics and Automation (Ed. 4)",
+    "author": "S.S. Rattan",
+    "genre": "Mechanical Engg",
+    "total_copies": 82,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10431",
+    "title": "Finite Element Analysis (Ed. 4)",
+    "author": "Yunus A. Çengel",
+    "genre": "Mechanical Engg",
+    "total_copies": 75,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10432",
+    "title": "Industrial Engineering & Management (Ed. 4)",
+    "author": "S. Ramamrutham",
+    "genre": "Mechanical Engg",
+    "total_copies": 60,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10433",
+    "title": "Refrigeration and Air Conditioning (Ed. 4)",
+    "author": "Rajput R.K.",
+    "genre": "Mechanical Engg",
+    "total_copies": 83,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10434",
+    "title": "Automobile Engineering (Ed. 4)",
+    "author": "Sadhu Singh",
+    "genre": "Mechanical Engg",
+    "total_copies": 87,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10435",
+    "title": "Kinematics of Machinery (Ed. 4)",
+    "author": "B.C. Punmia",
+    "genre": "Mechanical Engg",
+    "total_copies": 68,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10436",
+    "title": "Material Science and Metallurgy (Ed. 4)",
+    "author": "K.L. Narayana",
+    "genre": "Mechanical Engg",
+    "total_copies": 59,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10437",
+    "title": "A Textbook of Machine Design (Ed. 5)",
+    "author": "R.S. Khurmi & J.K. Gupta",
+    "genre": "Mechanical Engg",
+    "total_copies": 95,
+    "available_copies": 89
+  },
+  {
+    "book_id": "BK10438",
+    "title": "Engineering Thermodynamics (Ed. 5)",
+    "author": "P.K. Nag",
+    "genre": "Mechanical Engg",
+    "total_copies": 55,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10439",
+    "title": "Design of Machine Elements (Ed. 5)",
+    "author": "V.B. Bhandari",
+    "genre": "Mechanical Engg",
+    "total_copies": 75,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10440",
+    "title": "Theory of Machines (Ed. 5)",
+    "author": "S.S. Rattan",
+    "genre": "Mechanical Engg",
+    "total_copies": 75,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10441",
+    "title": "Advanced Engineering Mathematics",
+    "author": "Erwin Kreyszig",
+    "genre": "Mathematics & Science",
+    "total_copies": 52,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10442",
+    "title": "Higher Engineering Mathematics",
+    "author": "B.S. Grewal",
+    "genre": "Mathematics & Science",
+    "total_copies": 99,
+    "available_copies": 99
+  },
+  {
+    "book_id": "BK10443",
+    "title": "Linear Algebra and Its Applications",
+    "author": "Gilbert Strang",
+    "genre": "Mathematics & Science",
+    "total_copies": 84,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10444",
+    "title": "Calculus: Early Transcendentals",
+    "author": "James Stewart",
+    "genre": "Mathematics & Science",
+    "total_copies": 65,
+    "available_copies": 62
+  },
+  {
+    "book_id": "BK10445",
+    "title": "A Textbook of Engineering Mathematics",
+    "author": "H.K. Dass",
+    "genre": "Mathematics & Science",
+    "total_copies": 57,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10446",
+    "title": "Discrete Mathematics for Computer Science",
+    "author": "Kenneth H. Rosen",
+    "genre": "Mathematics & Science",
+    "total_copies": 50,
+    "available_copies": 42
+  },
+  {
+    "book_id": "BK10447",
+    "title": "A First Course in Probability",
+    "author": "Sheldon Ross",
+    "genre": "Mathematics & Science",
+    "total_copies": 84,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10448",
+    "title": "Calculus Vol 1 & 2",
+    "author": "George B. Thomas",
+    "genre": "Mathematics & Science",
+    "total_copies": 93,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10449",
+    "title": "Linear Algebra Done Right",
+    "author": "David C. Lay",
+    "genre": "Mathematics & Science",
+    "total_copies": 78,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10450",
+    "title": "What Is Mathematics?",
+    "author": "Richard Courant",
+    "genre": "Mathematics & Science",
+    "total_copies": 79,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10451",
+    "title": "Differential Equations and Linear Algebra",
+    "author": "Erwin Kreyszig",
+    "genre": "Mathematics & Science",
+    "total_copies": 72,
+    "available_copies": 72
+  },
+  {
+    "book_id": "BK10452",
+    "title": "Numerical Methods for Engineers",
+    "author": "B.S. Grewal",
+    "genre": "Mathematics & Science",
+    "total_copies": 58,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10453",
+    "title": "Complex Variables and Applications",
+    "author": "Gilbert Strang",
+    "genre": "Mathematics & Science",
+    "total_copies": 89,
+    "available_copies": 78
+  },
+  {
+    "book_id": "BK10454",
+    "title": "Mathematical Statistics with Applications",
+    "author": "James Stewart",
+    "genre": "Mathematics & Science",
+    "total_copies": 53,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10455",
+    "title": "Vector Calculus",
+    "author": "H.K. Dass",
+    "genre": "Mathematics & Science",
+    "total_copies": 95,
+    "available_copies": 84
+  },
+  {
+    "book_id": "BK10456",
+    "title": "Introductory Abstract Algebra",
+    "author": "Kenneth H. Rosen",
+    "genre": "Mathematics & Science",
+    "total_copies": 50,
+    "available_copies": 45
+  },
+  {
+    "book_id": "BK10457",
+    "title": "Optimization Methods in Engineering",
+    "author": "Sheldon Ross",
+    "genre": "Mathematics & Science",
+    "total_copies": 67,
+    "available_copies": 63
+  },
+  {
+    "book_id": "BK10458",
+    "title": "Physics for Scientists and Engineers",
+    "author": "George B. Thomas",
+    "genre": "Mathematics & Science",
+    "total_copies": 80,
+    "available_copies": 72
+  },
+  {
+    "book_id": "BK10459",
+    "title": "Quantum Mechanics Fundamentals",
+    "author": "David C. Lay",
+    "genre": "Mathematics & Science",
+    "total_copies": 74,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10460",
+    "title": "Statistical Physics",
+    "author": "Richard Courant",
+    "genre": "Mathematics & Science",
+    "total_copies": 67,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10461",
+    "title": "Advanced Engineering Mathematics (Ed. 4)",
+    "author": "Erwin Kreyszig",
+    "genre": "Mathematics & Science",
+    "total_copies": 56,
+    "available_copies": 50
+  },
+  {
+    "book_id": "BK10462",
+    "title": "Higher Engineering Mathematics (Ed. 4)",
+    "author": "B.S. Grewal",
+    "genre": "Mathematics & Science",
+    "total_copies": 73,
+    "available_copies": 69
+  },
+  {
+    "book_id": "BK10463",
+    "title": "Linear Algebra and Its Applications (Ed. 4)",
+    "author": "Gilbert Strang",
+    "genre": "Mathematics & Science",
+    "total_copies": 61,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10464",
+    "title": "Calculus: Early Transcendentals (Ed. 4)",
+    "author": "James Stewart",
+    "genre": "Mathematics & Science",
+    "total_copies": 85,
+    "available_copies": 85
+  },
+  {
+    "book_id": "BK10465",
+    "title": "A Textbook of Engineering Mathematics (Ed. 4)",
+    "author": "H.K. Dass",
+    "genre": "Mathematics & Science",
+    "total_copies": 94,
+    "available_copies": 94
+  },
+  {
+    "book_id": "BK10466",
+    "title": "Discrete Mathematics for Computer Science (Ed. 4)",
+    "author": "Kenneth H. Rosen",
+    "genre": "Mathematics & Science",
+    "total_copies": 61,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10467",
+    "title": "A First Course in Probability (Ed. 4)",
+    "author": "Sheldon Ross",
+    "genre": "Mathematics & Science",
+    "total_copies": 66,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10468",
+    "title": "Calculus Vol 1 & 2 (Ed. 4)",
+    "author": "George B. Thomas",
+    "genre": "Mathematics & Science",
+    "total_copies": 64,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10469",
+    "title": "Linear Algebra Done Right (Ed. 4)",
+    "author": "David C. Lay",
+    "genre": "Mathematics & Science",
+    "total_copies": 56,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10470",
+    "title": "What Is Mathematics? (Ed. 4)",
+    "author": "Richard Courant",
+    "genre": "Mathematics & Science",
+    "total_copies": 79,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10471",
+    "title": "Differential Equations and Linear Algebra (Ed. 4)",
+    "author": "Erwin Kreyszig",
+    "genre": "Mathematics & Science",
+    "total_copies": 62,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10472",
+    "title": "Numerical Methods for Engineers (Ed. 4)",
+    "author": "B.S. Grewal",
+    "genre": "Mathematics & Science",
+    "total_copies": 90,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10473",
+    "title": "Complex Variables and Applications (Ed. 4)",
+    "author": "Gilbert Strang",
+    "genre": "Mathematics & Science",
+    "total_copies": 58,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10474",
+    "title": "Mathematical Statistics with Applications (Ed. 4)",
+    "author": "James Stewart",
+    "genre": "Mathematics & Science",
+    "total_copies": 73,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10475",
+    "title": "Vector Calculus (Ed. 4)",
+    "author": "H.K. Dass",
+    "genre": "Mathematics & Science",
+    "total_copies": 86,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10476",
+    "title": "Introductory Abstract Algebra (Ed. 4)",
+    "author": "Kenneth H. Rosen",
+    "genre": "Mathematics & Science",
+    "total_copies": 70,
+    "available_copies": 64
+  },
+  {
+    "book_id": "BK10477",
+    "title": "Optimization Methods in Engineering (Ed. 4)",
+    "author": "Sheldon Ross",
+    "genre": "Mathematics & Science",
+    "total_copies": 83,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10478",
+    "title": "Physics for Scientists and Engineers (Ed. 4)",
+    "author": "George B. Thomas",
+    "genre": "Mathematics & Science",
+    "total_copies": 66,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10479",
+    "title": "Quantum Mechanics Fundamentals (Ed. 4)",
+    "author": "David C. Lay",
+    "genre": "Mathematics & Science",
+    "total_copies": 87,
+    "available_copies": 82
+  },
+  {
+    "book_id": "BK10480",
+    "title": "Statistical Physics (Ed. 4)",
+    "author": "Richard Courant",
+    "genre": "Mathematics & Science",
+    "total_copies": 79,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10481",
+    "title": "Advanced Engineering Mathematics (Ed. 5)",
+    "author": "Erwin Kreyszig",
+    "genre": "Mathematics & Science",
+    "total_copies": 56,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10482",
+    "title": "Higher Engineering Mathematics (Ed. 5)",
+    "author": "B.S. Grewal",
+    "genre": "Mathematics & Science",
+    "total_copies": 69,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10483",
+    "title": "Linear Algebra and Its Applications (Ed. 5)",
+    "author": "Gilbert Strang",
+    "genre": "Mathematics & Science",
+    "total_copies": 64,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10484",
+    "title": "Calculus: Early Transcendentals (Ed. 5)",
+    "author": "James Stewart",
+    "genre": "Mathematics & Science",
+    "total_copies": 88,
+    "available_copies": 77
+  },
+  {
+    "book_id": "BK10485",
+    "title": "Marketing Management",
+    "author": "Philip Kotler",
+    "genre": "Management & Humanities",
+    "total_copies": 74,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10486",
+    "title": "Organizational Behavior",
+    "author": "Stephen P. Robbins",
+    "genre": "Management & Humanities",
+    "total_copies": 63,
+    "available_copies": 59
+  },
+  {
+    "book_id": "BK10487",
+    "title": "The Fortune at the Bottom of the Pyramid",
+    "author": "C.K. Prahalad",
+    "genre": "Management & Humanities",
+    "total_copies": 63,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10488",
+    "title": "The Practice of Management",
+    "author": "Peter F. Drucker",
+    "genre": "Management & Humanities",
+    "total_copies": 91,
+    "available_copies": 91
+  },
+  {
+    "book_id": "BK10489",
+    "title": "Competitive Strategy",
+    "author": "Michael E. Porter",
+    "genre": "Management & Humanities",
+    "total_copies": 56,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10490",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "genre": "Management & Humanities",
+    "total_copies": 71,
+    "available_copies": 67
+  },
+  {
+    "book_id": "BK10491",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "genre": "Management & Humanities",
+    "total_copies": 57,
+    "available_copies": 47
+  },
+  {
+    "book_id": "BK10492",
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton M. Christensen",
+    "genre": "Management & Humanities",
+    "total_copies": 59,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10493",
+    "title": "Start with Why",
+    "author": "Simon Sinek",
+    "genre": "Management & Humanities",
+    "total_copies": 51,
+    "available_copies": 41
+  },
+  {
+    "book_id": "BK10494",
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "genre": "Management & Humanities",
+    "total_copies": 66,
+    "available_copies": 66
+  },
+  {
+    "book_id": "BK10495",
+    "title": "Principles of Management",
+    "author": "Philip Kotler",
+    "genre": "Management & Humanities",
+    "total_copies": 73,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10496",
+    "title": "Financial Accounting for Management",
+    "author": "Stephen P. Robbins",
+    "genre": "Management & Humanities",
+    "total_copies": 58,
+    "available_copies": 51
+  },
+  {
+    "book_id": "BK10497",
+    "title": "Human Resource Management",
+    "author": "C.K. Prahalad",
+    "genre": "Management & Humanities",
+    "total_copies": 83,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10498",
+    "title": "Operations Management",
+    "author": "Peter F. Drucker",
+    "genre": "Management & Humanities",
+    "total_copies": 93,
+    "available_copies": 91
+  },
+  {
+    "book_id": "BK10499",
+    "title": "Supply Chain Management",
+    "author": "Michael E. Porter",
+    "genre": "Management & Humanities",
+    "total_copies": 89,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10500",
+    "title": "Strategic Management",
+    "author": "Daniel Kahneman",
+    "genre": "Management & Humanities",
+    "total_copies": 52,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10501",
+    "title": "Business Ethics & Corporate Governance",
+    "author": "Jim Collins",
+    "genre": "Management & Humanities",
+    "total_copies": 61,
+    "available_copies": 56
+  },
+  {
+    "book_id": "BK10502",
+    "title": "Entrepreneurship & Small Business",
+    "author": "Clayton M. Christensen",
+    "genre": "Management & Humanities",
+    "total_copies": 100,
+    "available_copies": 99
+  },
+  {
+    "book_id": "BK10503",
+    "title": "Technical Communication Essentials",
+    "author": "Simon Sinek",
+    "genre": "Management & Humanities",
+    "total_copies": 79,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10504",
+    "title": "Professional Ethics in Engineering",
+    "author": "Robert T. Kiyosaki",
+    "genre": "Management & Humanities",
+    "total_copies": 84,
+    "available_copies": 81
+  },
+  {
+    "book_id": "BK10505",
+    "title": "Marketing Management (Ed. 4)",
+    "author": "Philip Kotler",
+    "genre": "Management & Humanities",
+    "total_copies": 82,
+    "available_copies": 73
+  },
+  {
+    "book_id": "BK10506",
+    "title": "Organizational Behavior (Ed. 4)",
+    "author": "Stephen P. Robbins",
+    "genre": "Management & Humanities",
+    "total_copies": 76,
+    "available_copies": 68
+  },
+  {
+    "book_id": "BK10507",
+    "title": "The Fortune at the Bottom of the Pyramid (Ed. 4)",
+    "author": "C.K. Prahalad",
+    "genre": "Management & Humanities",
+    "total_copies": 55,
+    "available_copies": 52
+  },
+  {
+    "book_id": "BK10508",
+    "title": "The Practice of Management (Ed. 4)",
+    "author": "Peter F. Drucker",
+    "genre": "Management & Humanities",
+    "total_copies": 86,
+    "available_copies": 86
+  },
+  {
+    "book_id": "BK10509",
+    "title": "Competitive Strategy (Ed. 4)",
+    "author": "Michael E. Porter",
+    "genre": "Management & Humanities",
+    "total_copies": 89,
+    "available_copies": 87
+  },
+  {
+    "book_id": "BK10510",
+    "title": "Thinking, Fast and Slow (Ed. 4)",
+    "author": "Daniel Kahneman",
+    "genre": "Management & Humanities",
+    "total_copies": 76,
+    "available_copies": 76
+  },
+  {
+    "book_id": "BK10511",
+    "title": "Good to Great (Ed. 4)",
+    "author": "Jim Collins",
+    "genre": "Management & Humanities",
+    "total_copies": 63,
+    "available_copies": 60
+  },
+  {
+    "book_id": "BK10512",
+    "title": "The Innovator's Dilemma (Ed. 4)",
+    "author": "Clayton M. Christensen",
+    "genre": "Management & Humanities",
+    "total_copies": 88,
+    "available_copies": 80
+  },
+  {
+    "book_id": "BK10513",
+    "title": "Start with Why (Ed. 4)",
+    "author": "Simon Sinek",
+    "genre": "Management & Humanities",
+    "total_copies": 63,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10514",
+    "title": "Rich Dad Poor Dad (Ed. 4)",
+    "author": "Robert T. Kiyosaki",
+    "genre": "Management & Humanities",
+    "total_copies": 57,
+    "available_copies": 53
+  },
+  {
+    "book_id": "BK10515",
+    "title": "Principles of Management (Ed. 4)",
+    "author": "Philip Kotler",
+    "genre": "Management & Humanities",
+    "total_copies": 76,
+    "available_copies": 74
+  },
+  {
+    "book_id": "BK10516",
+    "title": "Financial Accounting for Management (Ed. 4)",
+    "author": "Stephen P. Robbins",
+    "genre": "Management & Humanities",
+    "total_copies": 50,
+    "available_copies": 49
+  },
+  {
+    "book_id": "BK10517",
+    "title": "Human Resource Management (Ed. 4)",
+    "author": "C.K. Prahalad",
+    "genre": "Management & Humanities",
+    "total_copies": 53,
+    "available_copies": 48
+  },
+  {
+    "book_id": "BK10518",
+    "title": "Operations Management (Ed. 4)",
+    "author": "Peter F. Drucker",
+    "genre": "Management & Humanities",
+    "total_copies": 52,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10519",
+    "title": "Supply Chain Management (Ed. 4)",
+    "author": "Michael E. Porter",
+    "genre": "Management & Humanities",
+    "total_copies": 71,
+    "available_copies": 70
+  },
+  {
+    "book_id": "BK10520",
+    "title": "Strategic Management (Ed. 4)",
+    "author": "Daniel Kahneman",
+    "genre": "Management & Humanities",
+    "total_copies": 58,
+    "available_copies": 58
+  },
+  {
+    "book_id": "BK10521",
+    "title": "Business Ethics & Corporate Governance (Ed. 4)",
+    "author": "Jim Collins",
+    "genre": "Management & Humanities",
+    "total_copies": 83,
+    "available_copies": 83
+  },
+  {
+    "book_id": "BK10522",
+    "title": "Entrepreneurship & Small Business (Ed. 4)",
+    "author": "Clayton M. Christensen",
+    "genre": "Management & Humanities",
+    "total_copies": 93,
+    "available_copies": 88
+  },
+  {
+    "book_id": "BK10523",
+    "title": "Technical Communication Essentials (Ed. 4)",
+    "author": "Simon Sinek",
+    "genre": "Management & Humanities",
+    "total_copies": 59,
+    "available_copies": 55
+  },
+  {
+    "book_id": "BK10524",
+    "title": "Professional Ethics in Engineering (Ed. 4)",
+    "author": "Robert T. Kiyosaki",
+    "genre": "Management & Humanities",
+    "total_copies": 68,
+    "available_copies": 65
+  },
+  {
+    "book_id": "BK10525",
+    "title": "Marketing Management (Ed. 5)",
+    "author": "Philip Kotler",
+    "genre": "Management & Humanities",
+    "total_copies": 55,
+    "available_copies": 46
+  },
+  {
+    "book_id": "BK10526",
+    "title": "Organizational Behavior (Ed. 5)",
+    "author": "Stephen P. Robbins",
+    "genre": "Management & Humanities",
+    "total_copies": 65,
+    "available_copies": 54
+  },
+  {
+    "book_id": "BK10527",
+    "title": "The Fortune at the Bottom of the Pyramid (Ed. 5)",
+    "author": "C.K. Prahalad",
+    "genre": "Management & Humanities",
+    "total_copies": 85,
+    "available_copies": 79
+  },
+  {
+    "book_id": "BK10528",
+    "title": "The Practice of Management (Ed. 5)",
+    "author": "Peter F. Drucker",
+    "genre": "Management & Humanities",
+    "total_copies": 79,
+    "available_copies": 74
+  }
+]

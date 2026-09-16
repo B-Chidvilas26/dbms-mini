@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrita Vishwa Vidyapeetham - Chennai Campus Central Library System</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js for Analytics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div class="app-layout">
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="brand-text">
+                    <h2>Amrita Library</h2>
+                    <span class="subtext">Chennai Campus</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#dashboard" class="nav-item active" data-tab="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i> Dashboard Analytics
+                </a>
+                <a href="#books" class="nav-item" data-tab="books">
+                    <i class="fa-solid fa-book-bookmark"></i> Books Catalog (500+)
+                </a>
+                <a href="#students" class="nav-item" data-tab="students">
+                    <i class="fa-solid fa-user-graduate"></i> Student Directory
+                </a>
+                <a href="#issues" class="nav-item" data-tab="issues">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i> Issue & Return Portal
+                </a>
+                <a href="#admins" class="nav-item" data-tab="admins">
+                    <i class="fa-solid fa-user-shield"></i> Library Staff & Admins
+                </a>
+                <a href="#transactions" class="nav-item" data-tab="transactions">
+                    <i class="fa-solid fa-clock-rotate-left"></i> Audit Transactions
+                </a>
+                <a href="#calculator" class="nav-item" data-tab="calculator">
+                    <i class="fa-solid fa-calculator"></i> Fine Estimator Tool
+                </a>
+                <a href="#procedures" class="nav-item" data-tab="procedures">
+                    <i class="fa-solid fa-database"></i> Database Architecture
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="db-badge" id="dbStatusBadge">
+                    <span class="status-dot green"></span>
+                    <span id="dbStatusText">Amrita System Connected</span>
+                </div>
+                <div class="user-card" id="userCard">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <div class="user-info">
+                        <span class="user-name" id="adminDisplayName">Guest User</span>
+                        <span class="user-role" id="adminRoleName">Portal Visitor (Read-Only)</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="pageTitle">Amrita Vishwa Vidyapeetham</h1>
+                    <p class="subtitle" id="pageSubtitle">Chennai Campus Central Library Management System</p>
+                </div>
+
+                <div class="header-actions">
+                    <!-- Global Search -->
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="globalSearchInput" placeholder="Search Book ID, Student ID, Title...">
+                    </div>
+
+                    <!-- Theme Toggle -->
+                    <button class="btn-icon" id="themeToggleBtn" title="Toggle Light/Dark Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <!-- Add Admin Button (Sumanth Only) -->
+                    <button class="btn btn-outline" id="addAdminBtn" onclick="openAddAdminModal()" title="Add New Admin Staff (Major Admin Only)">
+                        <i class="fa-solid fa-user-plus"></i> + Add Admin
+                    </button>
+
+                    <!-- Change Password -->
+                    <button class="btn btn-outline" onclick="openChangePasswordModal()" title="Change Admin Password">
+                        <i class="fa-solid fa-key"></i> Change Password
+                    </button>
+
+                    <!-- Login/Logout -->
+                    <button class="btn btn-primary" id="authBtn">
+                        <i class="fa-solid fa-right-to-bracket"></i> Admin Login
+                    </button>
+                </div>
+            </header>
+
+            <!-- Alert Banner -->
+            <div id="alertBanner" class="alert hidden">
+                <i class="fa-solid fa-circle-info"></i>
+                <span id="alertMessage">Message</span>
+                <button class="alert-close" onclick="closeAlert()">&times;</button>
+            </div>
+
+            <!-- TAB 1: DASHBOARD OVERVIEW -->
+            <section id="tab-dashboard" class="tab-page active">
+                <!-- Stat Cards Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card blue">
+                        <div class="stat-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Total Unique Book Titles</span>
+                            <h3 class="stat-value" id="statBooks">528</h3>
+                            <span class="stat-hint"><i class="fa-solid fa-layer-group"></i> Across 15 Academic Departments</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card purple">
+                        <div class="stat-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Total Physical Copies</span>
+                            <h3 class="stat-value" id="statCopies">39,450</h3>
+                            <span class="stat-hint"><i class="fa-solid fa-check"></i> 50 to 100 Copies Per Book</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card orange">
+                        <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Registered Students</span>
+                            <h3 class="stat-value" id="statStudents">8</h3>
+                            <span class="stat-hint"><i class="fa-solid fa-arrow-up"></i> Active Student Registry</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card green">
+                        <div class="stat-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Total Fines Collected</span>
+                            <h3 class="stat-value" id="statFines">₹0.00</h3>
+                            <span class="stat-hint"><i class="fa-solid fa-check-circle"></i> ₹10/day automated fine rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-grid">
+                    <div class="card chart-card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-fire text-orange"></i> Top 5 Most Borrowed Books</h3>
+                            <span class="badge badge-info">Amrita Analytics</span>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="topBooksChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="card chart-card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-pie-chart text-purple"></i> Stock Distribution by Academic Department</h3>
+                            <span class="badge badge-purple">Department Index</span>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="genreChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions & Overdue Banner -->
+                <div class="dashboard-bottom-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-triangle-exclamation text-warning"></i> Active Overdue Books Summary</h3>
+                            <span class="badge badge-warning">Action Required</span>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Issue ID</th>
+                                            <th>Student ID & Name</th>
+                                            <th>Book ID & Title</th>
+                                            <th>Due Date</th>
+                                            <th>Fine</th>
+                                            <th>Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="overdueTableBody">
+                                        <tr><td colspan="6" class="text-center text-muted">Loading overdue items...</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: BOOK CATALOG (500+ BOOKS WITH 15 DEPARTMENTS) -->
+            <section id="tab-books" class="tab-page">
+                <div class="action-bar">
+                    <div class="filter-group">
+                        <input type="text" id="bookSearchInput" placeholder="Search Book ID (e.g. BK10001), Title, Author..." class="form-control" style="max-width: 320px;">
+                        
+                        <select id="genreFilterSelect" class="form-control" style="max-width: 240px;">
+                            <option value="">All 15 Departments</option>
+                            <option value="Computer Science">Computer Science & Engg (CSE)</option>
+                            <option value="Artificial Intelligence">Artificial Intelligence & Data Science</option>
+                            <option value="Database Systems">Database Systems & Big Data</option>
+                            <option value="Software Engineering">Software Engineering & Architecture</option>
+                            <option value="Web Development">Web & Full-Stack Development</option>
+                            <option value="Operating Systems">Operating Systems & Embedded</option>
+                            <option value="Cybersecurity">Cybersecurity & Forensics</option>
+                            <option value="Cloud Computing">Cloud Computing & DevOps</option>
+                            <option value="Electronics Engg">Electronics & Comm Engg (ECE)</option>
+                            <option value="Electrical Engg">Electrical & Electronics Engg (EEE)</option>
+                            <option value="Mechanical Engg">Mechanical Engineering (ME)</option>
+                            <option value="Automation & Robotics">Automation & Robotics</option>
+                            <option value="Civil Engineering">Civil Engineering (CE)</option>
+                            <option value="Mathematics & Science">Mathematics & Physics</option>
+                            <option value="Management & Humanities">Management & Social Sciences</option>
+                        </select>
+
+                        <select id="bookSortSelect" class="form-control" style="max-width: 170px;">
+                            <option value="id">Sort: Book ID</option>
+                            <option value="title">Sort: Title A-Z</option>
+                            <option value="copies">Sort: Most Copies</option>
+                        </select>
+                    </div>
+
+                    <div class="btn-group">
+                        <button class="btn btn-outline" onclick="exportBooksCSV()">
+                            <i class="fa-solid fa-file-csv"></i> Export CSV
+                        </button>
+                        <button class="btn btn-primary" onclick="openAddBookModal()">
+                            <i class="fa-solid fa-plus"></i> Add New Book
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-book"></i> Central Library Catalog Index</h3>
+                        <div class="header-badge-group">
+                            <span class="badge badge-purple" id="bookCountBadge">Showing 528 Books</span>
+                        </div>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Book ID</th>
+                                        <th>Book Title & Edition</th>
+                                        <th>Author</th>
+                                        <th>Department Genre</th>
+                                        <th>Total Copies</th>
+                                        <th>Available Copies</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="booksTableBody">
+                                    <tr><td colspan="8" class="text-center text-muted">Loading 500+ book titles...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Pagination Footer -->
+                    <div class="pagination-footer">
+                        <div class="pagination-info">
+                            Showing page <span id="currentPageText">1</span> of <span id="totalPagesText">27</span> (<span id="totalItemsText">528</span> books total)
+                        </div>
+                        <div class="pagination-controls">
+                            <label>Per page:</label>
+                            <select id="pageSizeSelect" class="form-control inline-select">
+                                <option value="20" selected>20</option>
+                                <option value="50">50</option>
+                                <option value="100">100</option>
+                            </select>
+                            <button class="btn btn-sm btn-outline" id="prevPageBtn" onclick="changePage(-1)"><i class="fa-solid fa-chevron-left"></i> Prev</button>
+                            <button class="btn btn-sm btn-outline" id="nextPageBtn" onclick="changePage(1)">Next <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 3: STUDENT REGISTRY DIRECTORY -->
+            <section id="tab-students" class="tab-page">
+                <div class="action-bar">
+                    <div class="filter-group">
+                        <input type="text" id="studentSearchInput" placeholder="🔍 Search by Student ID (e.g. AMR7001), Name, Course..." class="form-control" style="max-width: 450px;">
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn btn-outline" onclick="exportStudentsCSV()">
+                            <i class="fa-solid fa-file-csv"></i> Export CSV
+                        </button>
+                        <button class="btn btn-primary" onclick="openAddStudentModal()">
+                            <i class="fa-solid fa-user-plus"></i> Register Student
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-user-graduate"></i> Amrita Student Registry Directory</h3>
+                        <span class="badge badge-info">Searchable Directory</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student Roll ID</th>
+                                        <th>Student Full Name</th>
+                                        <th>Course / Department Branch</th>
+                                        <th>Academic Year</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="studentsTableBody">
+                                    <tr><td colspan="5" class="text-center text-muted">Loading student directory...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 4: ISSUE & RETURN PORTAL -->
+            <section id="tab-issues" class="tab-page">
+                <div class="action-bar">
+                    <div class="filter-group">
+                        <input type="text" id="issueSearchInput" placeholder="🔍 Search by Issue ID (e.g. IS50001), Student ID (AMR7001), Book ID (BK10001)..." class="form-control" style="max-width: 520px;">
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn btn-outline" onclick="exportIssuedCSV()">
+                            <i class="fa-solid fa-file-csv"></i> Export CSV
+                        </button>
+                        <button class="btn btn-primary" onclick="openIssueModal()">
+                            <i class="fa-solid fa-plus-circle"></i> Issue New Book
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-list-check"></i> Issued Books Registry</h3>
+                        <span class="badge badge-info">Active Issues Registry</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Issue ID</th>
+                                        <th>Student ID & Name</th>
+                                        <th>Book ID & Title</th>
+                                        <th>Issue Date</th>
+                                        <th>Due Date</th>
+                                        <th>Return Date</th>
+                                        <th>Fine (₹)</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="issuedTableBody">
+                                    <tr><td colspan="9" class="text-center text-muted">Loading issued book registry...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 5: ADMINS & LIBRARY STAFF DIRECTORY -->
+            <section id="tab-admins" class="tab-page">
+                <div class="action-bar">
+                    <div class="filter-group">
+                        <p class="text-muted" style="font-size: 0.85rem;"><i class="fa-solid fa-crown text-warning"></i> Major Main Admin <strong>Sumanth</strong> can register unlimited new staff admins, assign reference passwords, and manage administrative privileges.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="openAddAdminModal()">
+                        <i class="fa-solid fa-user-plus"></i> + Add New Library Admin
+                    </button>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-user-shield text-purple"></i> Amrita Central Library Administration Staff Directory</h3>
+                        <span class="badge badge-purple" id="adminCountBadge">Authorized System Admins</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Admin ID</th>
+                                        <th>Admin Username</th>
+                                        <th>Active / Reference Password</th>
+                                        <th>Official Role & Designation</th>
+                                        <th>Created Date</th>
+                                        <th>Management Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="adminsTableBody">
+                                    <tr><td colspan="6" class="text-center text-muted">Loading admin staff list...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- TAB 6: AUDIT TRANSACTIONS -->
+            <section id="tab-transactions" class="tab-page">
+                <!-- Action Bar with Search & Type Filter -->
+                <div class="action-bar mb-4">
+                    <div class="filter-group" style="flex: 1; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+                        <input type="text" id="transactionSearchInput" placeholder="🔍 Search Tx ID (e.g. TX90001), Ref ID (BK10001 / AMR7001), Details, or Admin..." class="form-control" style="max-width: 480px; flex: 1;" oninput="filterTransactions()">
+                        
+                        <select id="transactionTypeFilter" class="form-control" style="max-width: 230px;" onchange="filterTransactions()">
+                            <option value="">All Transaction Types</option>
+                            <option value="ISSUE_BOOK">📖 ISSUE_BOOK</option>
+                            <option value="RETURN_BOOK">📦 RETURN_BOOK</option>
+                            <option value="RENEW_BOOK">🔄 RENEW_BOOK</option>
+                            <option value="ADD_BOOK">📚 ADD_BOOK</option>
+                            <option value="ADD_STUDENT">🎓 ADD_STUDENT</option>
+                            <option value="ADD_ADMIN">👑 ADD_ADMIN</option>
+                            <option value="DELETE_ADMIN">🗑️ DELETE_ADMIN</option>
+                            <option value="UPDATE_ADMIN_PASS">🔑 UPDATE_ADMIN_PASS</option>
+                        </select>
+                    </div>
+
+                    <div class="btn-group">
+                        <button class="btn btn-outline" onclick="exportTransactionsCSV()">
+                            <i class="fa-solid fa-file-csv"></i> Export Audit Log CSV
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Audit Summary Stats Grid -->
+                <div class="stats-grid mb-4" id="auditStatsGrid">
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="fa-solid fa-receipt"></i></div>
+                        <div class="stat-details">
+                            <h3 id="auditStatTotal">0</h3>
+                            <p>Total System Audit Logs</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="fa-solid fa-rotate"></i></div>
+                        <div class="stat-details">
+                            <h3 id="auditStatCirculation">0</h3>
+                            <p>Book Circulation Logs</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange"><i class="fa-solid fa-user-shield"></i></div>
+                        <div class="stat-details">
+                            <h3 id="auditStatAdminOps">0</h3>
+                            <p>Security & Admin Logs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card for Audit Table -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-clock-rotate-left text-purple"></i> System Audit Trail Logs</h3>
+                        <div style="display: flex; gap: 8px; align-items: center;">
+                            <span class="badge badge-purple" id="auditLogCountBadge">Loading audit log...</span>
+                            <span class="badge badge-success"><i class="fa-solid fa-circle-dot" style="font-size: 0.6rem;"></i> Live Audit</span>
+                        </div>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tx ID</th>
+                                        <th>Transaction Type</th>
+                                        <th>Reference ID</th>
+                                        <th>Action Details & Context</th>
+                                        <th>Timestamp</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="transactionsTableBody">
+                                    <tr><td colspan="5" class="text-center text-muted">Loading transaction logs...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 7: FINE CALCULATOR TOOL -->
+            <section id="tab-calculator" class="tab-page">
+                <div class="card" style="max-width: 650px; margin: 0 auto;">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-calculator text-orange"></i> Interactive Late Fine Calculator</h3>
+                        <span class="badge badge-warning">₹10 / Day Standard Rate</span>
+                    </div>
+                    <div class="card-body">
+                        <form onsubmit="calculateFineTool(event)">
+                            <div class="form-group">
+                                <label>Number of Overdue Days</label>
+                                <input type="number" id="calcDaysInput" class="form-control" required min="1" value="5" placeholder="e.g. 5">
+                            </div>
+                            <div class="form-group">
+                                <label>Custom Daily Fine Rate (₹)</label>
+                                <input type="number" id="calcRateInput" class="form-control" required min="1" value="10" placeholder="Default: 10">
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fa-solid fa-calculator"></i> Calculate Fine Amount
+                            </button>
+                        </form>
+
+                        <div id="calcResultBox" class="calc-result hidden">
+                            <div class="calc-title">Estimated Fine Assessment</div>
+                            <div class="calc-amount" id="calcAmountText">₹50.00</div>
+                            <div class="calc-detail" id="calcDetailText">5 days @ ₹10.00/day</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 8: DATABASE SCHEMA & ARCHITECTURE -->
+            <section id="tab-procedures" class="tab-page">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-database"></i> Amrita Central Library Database Schema</h3>
+                        <span class="badge badge-purple">AmritaLibraryDB</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-4">Enterprise database architecture powered by MySQL 8.0 with 30+ stored procedures:</p>
+                        
+                        <div class="procedure-grid">
+                            <div class="proc-card">
+                                <div class="proc-name">Admin Credentials (Major Admin: Sumanth)</div>
+                                <div class="proc-desc">Sumanth (Major Admin), Chidvillas, Pradyumna. Normal admins can update password anytime.</div>
+                            </div>
+                            <div class="proc-card">
+                                <div class="proc-name">Student Registry Architecture</div>
+                                <div class="proc-desc">7-character Roll IDs (e.g. AMR7001).</div>
+                            </div>
+                            <div class="proc-card">
+                                <div class="proc-name">Catalog Book Management</div>
+                                <div class="proc-desc">528 book titles with 50-100 copies per title across 15 departments.</div>
+                            </div>
+                            <div class="proc-card">
+                                <div class="proc-name">Book Issue & Due Date System</div>
+                                <div class="proc-desc">Automated 15-day issue period and max 3-book limit per student.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- MODAL: ADD / EDIT BOOK -->
+    <div class="modal-overlay" id="bookModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="bookModalTitle">Add New Book</h3>
+                <button class="modal-close" onclick="closeModal('bookModal')">&times;</button>
+            </div>
+            <form id="bookForm" onsubmit="handleBookSubmit(event)">
+                <input type="hidden" id="bookIdInput">
+                <div class="form-group">
+                    <label>Book Title *</label>
+                    <input type="text" id="bookTitleInput" class="form-control" required placeholder="e.g. Advanced Database Engineering">
+                </div>
+                <div class="form-group">
+                    <label>Author Name *</label>
+                    <input type="text" id="bookAuthorInput" class="form-control" required placeholder="e.g. Silberschatz & Korth">
+                </div>
+                <div class="form-row">
+                    <div class="form-group col">
+                        <label>Department / Genre *</label>
+                        <select id="bookGenreInput" class="form-control" required>
+                            <option value="Computer Science">Computer Science & Engg (CSE)</option>
+                            <option value="Artificial Intelligence">Artificial Intelligence & Data Science</option>
+                            <option value="Database Systems">Database Systems & Big Data</option>
+                            <option value="Software Engineering">Software Engineering & Architecture</option>
+                            <option value="Web Development">Web & Full-Stack Development</option>
+                            <option value="Operating Systems">Operating Systems & Embedded</option>
+                            <option value="Cybersecurity">Cybersecurity & Forensics</option>
+                            <option value="Cloud Computing">Cloud Computing & DevOps</option>
+                            <option value="Electronics Engg">Electronics & Comm Engg (ECE)</option>
+                            <option value="Electrical Engg">Electrical & Electronics Engg (EEE)</option>
+                            <option value="Mechanical Engg">Mechanical Engineering (ME)</option>
+                            <option value="Automation & Robotics">Automation & Robotics</option>
+                            <option value="Civil Engineering">Civil Engineering (CE)</option>
+                            <option value="Mathematics & Science">Mathematics & Physics</option>
+                            <option value="Management & Humanities">Management & Social Sciences</option>
+                        </select>
+                    </div>
+                    <div class="form-group col">
+                        <label>Total Copies (50 to 100) *</label>
+                        <input type="number" id="bookCopiesInput" class="form-control" required min="1" max="500" value="75">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="closeModal('bookModal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-save"></i> Save Book</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: ADD / EDIT STUDENT -->
+    <div class="modal-overlay" id="studentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="studentModalTitle">Register New Student</h3>
+                <button class="modal-close" onclick="closeModal('studentModal')">&times;</button>
+            </div>
+            <form id="studentForm" onsubmit="handleStudentSubmit(event)">
+                <input type="hidden" id="studentIdInput">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="studentNameInput" class="form-control" required placeholder="e.g. Sahil Kumar">
+                </div>
+                <div class="form-row">
+                    <div class="form-group col">
+                        <label>Course / Branch *</label>
+                        <input type="text" id="studentCourseInput" class="form-control" required placeholder="e.g. Computer Science & Engg">
+                    </div>
+                    <div class="form-group col">
+                        <label>Academic Year (1-4) *</label>
+                        <input type="number" id="studentYearInput" class="form-control" required min="1" max="4" value="1">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="closeModal('studentModal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-user-plus"></i> Save Student</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: ISSUE BOOK -->
+    <div class="modal-overlay" id="issueModal">
+        <div class="modal-content" style="max-width: 680px;">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-book-bookmark text-primary"></i> Issue Book to Student</h3>
+                <button class="modal-close" onclick="closeModal('issueModal')">&times;</button>
+            </div>
+            <form id="issueForm" onsubmit="handleIssueSubmit(event)">
+                <!-- Searchable Student Selection (Searchbar side-by-side with dropdown) -->
+                <div class="form-group mb-4">
+                    <label style="font-weight: 600; display: block; margin-bottom: 6px;">
+                        <i class="fa-solid fa-user-graduate text-info"></i> Search & Select Student *
+                    </label>
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <div style="flex: 1;">
+                            <input type="text" id="issueStudentSearchInput" class="form-control" placeholder="🔍 Search ID / Name..." oninput="filterIssueStudentDropdown(this.value)" autocomplete="off">
+                        </div>
+                        <div style="flex: 1.3;">
+                            <select id="issueStudentSelect" class="form-control" required onchange="onIssueStudentSelectChange(this)">
+                                <option value="">Select a student...</option>
+                            </select>
+                        </div>
+                    </div>
+                    <small class="text-muted" id="issueStudentMatchCount" style="display: block; margin-top: 4px; font-size: 0.8rem;"></small>
+                </div>
+
+                <!-- Searchable Book Selection (Searchbar side-by-side with dropdown) -->
+                <div class="form-group mb-4">
+                    <label style="font-weight: 600; display: block; margin-bottom: 6px;">
+                        <i class="fa-solid fa-book text-warning"></i> Search & Select Book *
+                    </label>
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <div style="flex: 1;">
+                            <input type="text" id="issueBookSearchInput" class="form-control" placeholder="🔍 Search Book ID / Title..." oninput="filterIssueBookDropdown(this.value)" autocomplete="off">
+                        </div>
+                        <div style="flex: 1.3;">
+                            <select id="issueBookSelect" class="form-control" required onchange="onIssueBookSelectChange(this)">
+                                <option value="">Select an available book...</option>
+                            </select>
+                        </div>
+                    </div>
+                    <small class="text-muted" id="issueBookMatchCount" style="display: block; margin-top: 4px; font-size: 0.8rem;"></small>
+                </div>
+
+                <div class="info-callout">
+                    <i class="fa-solid fa-clock text-primary"></i> Standard Issue Period: <strong>15 Days</strong>. Late fine: <strong>₹10/day</strong>. Max 3 active issues per student.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="closeModal('issueModal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Issue Book Now</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- MODAL: ADD ADMIN (MAJOR ADMIN SUMANTH ONLY) -->
+    <div class="modal-overlay" id="adminModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add Library Admin (Major Admin: Sumanth)</h3>
+                <button class="modal-close" onclick="closeModal('adminModal')">&times;</button>
+            </div>
+            <form id="adminForm" onsubmit="handleAdminSubmit(event)">
+                <div class="form-group">
+                    <label>Admin Username *</label>
+                    <input type="text" id="adminUsernameInput" class="form-control" required placeholder="e.g. Chidvillas / Pradyumna / NewAdmin">
+                </div>
+                <div class="form-group">
+                    <label>Assign Reference Password *</label>
+                    <input type="text" id="adminPasswordInput" class="form-control" required value="refPass123" placeholder="Reference password">
+                </div>
+                <div class="form-group">
+                    <label>Official Role / Title *</label>
+                    <input type="text" id="adminRoleInput" class="form-control" required placeholder="e.g. Senior Librarian / Library Officer">
+                </div>
+                <div class="info-callout mb-3">
+                    <i class="fa-solid fa-shield-halved"></i> Assigned reference password can be changed later by the admin using the <strong>Change Password</strong> button.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="closeModal('adminModal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-user-shield"></i> Create Admin & Assign Password</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: CHANGE ADMIN PASSWORD -->
+    <div class="modal-overlay" id="changePasswordModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-key text-purple"></i> Change Admin Password</h3>
+                <button class="modal-close" onclick="closeModal('changePasswordModal')">&times;</button>
+            </div>
+            <form id="changePasswordForm" onsubmit="handleChangePasswordSubmit(event)">
+                <div class="form-group">
+                    <label>Admin Username *</label>
+                    <input type="text" id="cpUsernameInput" class="form-control" required placeholder="Enter Admin Username">
+                </div>
+                <div class="form-group">
+                    <label>Current / Reference Password *</label>
+                    <input type="password" id="cpCurrentPasswordInput" class="form-control" required placeholder="Enter current password">
+                </div>
+                <div class="form-group">
+                    <label>New Password *</label>
+                    <input type="password" id="cpNewPasswordInput" class="form-control" required placeholder="Enter new strong password">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="closeModal('changePasswordModal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-key"></i> Update Password</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: ADMIN LOGIN -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-shield-halved text-primary"></i> Amrita Admin Authentication</h3>
+                <button class="modal-close" onclick="closeModal('loginModal')">&times;</button>
+            </div>
+            <form id="loginForm" onsubmit="handleLoginSubmit(event)">
+                <div class="form-group">
+                    <label>Admin Username (e.g. Sumanth / Chidvillas / Pradyumna)</label>
+                    <input type="text" id="loginUsername" class="form-control" required placeholder="Enter Admin Username" autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" class="form-control" required placeholder="Enter Password" autocomplete="current-password">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="closeModal('loginModal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-right-to-bracket"></i> Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
