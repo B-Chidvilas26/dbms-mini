@@ -2,7 +2,8 @@
 ### Professional DBMS Mini Project & Full-Stack Web Application
 **Author:** NAGARAMPALLI SARVAN KUMAR  
 **Database:** MySQL Server 8.0+ / SmartLibraryDB  
-**Tech Stack:** Node.js, Express.js, MySQL (mysql2 driver), HTML5, CSS3 Glassmorphism, JavaScript, Chart.js
+**Tech Stack:** Node.js, Express.js, MySQL (mysql2 driver), HTML5, CSS3 Glassmorphism, JavaScript, Chart.js  
+**Live Demo:** [dbms-mini-two.vercel.app](https://dbms-mini-two.vercel.app/)
 
 ---
 

@@ -1,5 +1,5 @@
 -- Project: Smart Library Management System
--- Author: NAGARAMPALLI SARVAN KUMAR
+-- Author: SUMANTH MANNAM
 
 -- =========================================================
 -- Step 1: Create Database and Tables
